@@ -3,23 +3,23 @@
 # source = https://bearblog.dev/discover/feed/
 # description = twtxt conversion of https://bearblog.dev/discover/feed/
 
-2026-11-25T18:08:00+00:00	AI is asbestos https://thecommabandit.bearblog.dev/ai-is-asbestos/
 2026-11-26T09:23:00+00:00	Introducing beardash.dev https://mgx.bearblog.dev/introducing-beardash/
 2026-11-26T14:58:00+00:00	What getting banned from Wetherspoons taught me about ownership https://emma.bearblog.dev/steakholder/
 2026-11-26T15:25:00+00:00	Make it rain on your blog (CSS) https://lordtoots.bearblog.dev/make-it-rain/
 2026-11-27T00:46:08.627377+00:00	yes, quicksand is real https://jeffdelp.bearblog.dev/yes-quicksand-is-real/
 2026-11-27T02:03:23.817081+00:00	Another Lonely Thanksgiving https://athylbene.bearblog.dev/another-lonely-thanksgiving/
-2026-11-27T04:38:57.523097+00:00	Happy Thanksgiving! https://blog.lauramichet.com/happy-thanksgiving/
 2026-11-27T07:14:00+00:00	After living in Iceland for 3 years, I've decided to move back home... https://ambers.blog/after-living-in-iceland-for-3-years-ive-decided-to-move-back-home/
 2026-11-27T08:53:00+00:00	I haven't had internet for months https://marcg.net/i-havent-had-internet-for-months/
 2026-11-27T12:11:56.241401+00:00	The self-defeating aspect of digital writing assistance https://itsme.bearblog.dev/the-self-defeating-aspect-of-digital-writing-assistance/
 2026-11-27T13:12:48.062867+00:00	The "Internet Is Dead" Take Is Dead https://oypster.org/the-internet-is-dead-take-is-dead/
 2026-11-27T15:29:00+00:00	Is anyone neurotypical these days? https://littleducky.bearblog.dev/is-anyone-neurotypical-these-days/
 2026-11-27T16:12:09.733433+00:00	Our Mental Illnesses are Incompatible https://rickw.bearblog.dev/our-mental-illnesses-are-incompatible/
-2026-11-27T16:20:34.987073+00:00	Domain of Dread: Insula https://elmc.at/domain-of-dread-insula/
 2026-11-27T18:13:00+00:00	The tempo https://robertbirming.com/the-tempo/
 2026-11-27T18:26:12.520076+00:00	How internet addiction has impacted my life https://mallory.bearblog.dev/how-internet-addiction-has-impacted-my-life/
 2026-11-27T20:17:47.674015+00:00	Will The “Big Web” Kill RSS? https://onlinegoddess.net/2026/11/will-big-web-kill-rss/
-2026-11-27T23:10:00+00:00	Play Report - Super Adventure 8: One Night at Lady Strahd's https://grendels-stepdad.bearblog.dev/play-report-super-adventure-8-one-night-at-lady-strahds/
-2026-11-27T23:34:48.633525+00:00	Fomoria Inches Toward Trad https://valerialoves.com/fomoria-inches-toward-trad/
+2026-11-27T23:34:00+00:00	Fomoria Inches Toward Trad https://valerialoves.com/fomoria-inches-toward-trad/
+2026-11-28T04:41:59.538859+00:00	Zzarchovian Dungeon Stocking https://unturnedhovel.bearblog.dev/zzarchovian-dungeon-stocking/
+2026-11-28T09:58:00+00:00	knowember 2026 https://polvoronii.bearblog.dev/knowember-2026/
+2026-11-28T10:52:08.893133+00:00	Reflections on volunteering at a suicide hotline https://dead-internet.bearblog.dev/reflections-on-volunteering-at-a-suicide-hotline/
 2026-11-28T11:11:25.398009+00:00	I'm sick of AI crap at school https://topopa.bearblog.dev/im-sick-of-ai-crap-at-school/
+2026-11-28T15:21:29.390877+00:00	AI needs a coffee https://robertbirming.com/ai-needs-coffee/
