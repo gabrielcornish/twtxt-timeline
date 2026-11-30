@@ -3,10 +3,8 @@
 # source = https://bearblog.dev/discover/feed/
 # description = twtxt conversion of https://bearblog.dev/discover/feed/
 
-2026-11-26T15:25:00+00:00	Make it rain on your blog (CSS) https://lordtoots.bearblog.dev/make-it-rain/
 2026-11-27T12:11:56.241401+00:00	The self-defeating aspect of digital writing assistance https://itsme.bearblog.dev/the-self-defeating-aspect-of-digital-writing-assistance/
 2026-11-27T13:12:48.062867+00:00	The "Internet Is Dead" Take Is Dead https://oypster.org/the-internet-is-dead-take-is-dead/
-2026-11-27T15:29:00+00:00	Is anyone neurotypical these days? https://littleducky.bearblog.dev/is-anyone-neurotypical-these-days/
 2026-11-27T18:13:00+00:00	The tempo https://robertbirming.com/the-tempo/
 2026-11-27T18:26:12.520076+00:00	How internet addiction has impacted my life https://mallory.bearblog.dev/how-internet-addiction-has-impacted-my-life/
 2026-11-27T20:17:00+00:00	Will The “Big Web” Kill RSS? https://onlinegoddess.net/2026/11/will-big-web-kill-rss/
@@ -17,9 +15,11 @@
 2026-11-28T23:38:00+00:00	Attention Kmart Shoppers https://www.wmprkr.xyz/attention-kmart-shoppers/
 2026-11-28T23:53:57.763329+00:00	📸 Pencil Wizard Josh https://pixelzaddy.com/pencil-wizard-josh/
 2026-11-29T00:58:00+00:00	Oh well. https://justkeeptyping.bearblog.dev/oh-well/
-2026-11-29T05:46:41.680856+00:00	Stolen From Us: Missing and Murdered Indigenous People in Washington https://cultnorthwest.com/missing-murdered-washington/
 2026-11-29T05:50:43.825254+00:00	My Single Digit Readership https://livingkindfully.bearblog.dev/my-single-digit-readership/
 2026-11-29T08:11:42.497523+00:00	i am interested in my friends and want them to be interested in me https://skuka.online/i-am-interested-in-my-friends-and-want-them-to-be-interested-in-me/
 2026-11-29T11:39:20.007552+00:00	Strangers in a Strange Land - TFB Session 8 https://sultansmusings.bearblog.dev/strangers-in-a-strange-land-tfb-session-8/
 2026-11-29T14:35:00+00:00	urban sketching for the first time https://polvoronii.bearblog.dev/urban-sketching/
-2026-11-29T14:41:00+00:00	depletion https://forestwood.bearblog.dev/depletion/
+2026-11-29T17:34:00+00:00	세계의 주인 https://kleinelaube.bearblog.dev/6649/
+2026-11-29T18:15:00+00:00	I made a blog that only lets you view a single, random post https://kami.bearblog.dev/i-made-a-blog-that-only-lets-you-view-a-single-random-post/
+2026-11-29T18:46:00+00:00	...one of the loveliest blog comments he's ever received. https://coreyblogs.com/one-of-the-loveliest-blog-comments-hes-ever-received/
+2026-11-29T19:26:54.065359+00:00	My AI Can Say “Bless You.” I’d Also Like to Work. https://thecynicalnerd.bearblog.dev/my-ai-can-say-bless-you-id-also-like-to-work/
