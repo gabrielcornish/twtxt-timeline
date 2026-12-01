@@ -3,23 +3,23 @@
 # source = https://bearblog.dev/discover/feed/
 # description = twtxt conversion of https://bearblog.dev/discover/feed/
 
-2026-11-27T12:11:56.241401+00:00	The self-defeating aspect of digital writing assistance https://itsme.bearblog.dev/the-self-defeating-aspect-of-digital-writing-assistance/
-2026-11-27T18:13:00+00:00	The tempo https://robertbirming.com/the-tempo/
 2026-11-27T20:17:00+00:00	Will The “Big Web” Kill RSS? https://onlinegoddess.net/2026/11/will-big-web-kill-rss/
-2026-11-28T11:11:25.398009+00:00	I'm sick of AI crap at school https://topopa.bearblog.dev/im-sick-of-ai-crap-at-school/
 2026-11-28T15:21:29.390877+00:00	AI needs a coffee https://robertbirming.com/ai-needs-coffee/
-2026-11-28T20:21:00+00:00	My Blog is Now on Bear https://davidmeissner.com/ive-moved-to-bear/
-2026-11-28T20:26:00+00:00	...a kinky caption contest! https://coreyblogs.com/a-kinky-caption-contest/
-2026-11-28T23:38:00+00:00	Attention Kmart Shoppers https://www.wmprkr.xyz/attention-kmart-shoppers/
-2026-11-29T00:58:00+00:00	Oh well. https://justkeeptyping.bearblog.dev/oh-well/
 2026-11-29T05:50:43.825254+00:00	My Single Digit Readership https://livingkindfully.bearblog.dev/my-single-digit-readership/
 2026-11-29T08:11:42.497523+00:00	i am interested in my friends and want them to be interested in me https://skuka.online/i-am-interested-in-my-friends-and-want-them-to-be-interested-in-me/
 2026-11-29T14:35:00+00:00	urban sketching for the first time https://polvoronii.bearblog.dev/urban-sketching/
-2026-11-29T17:34:00+00:00	세계의 주인 https://kleinelaube.bearblog.dev/6649/
 2026-11-29T18:15:00+00:00	I made a blog that only lets you view a single, random post https://kami.bearblog.dev/i-made-a-blog-that-only-lets-you-view-a-single-random-post/
 2026-11-29T18:46:00+00:00	...one of the loveliest blog comments he's ever received. https://coreyblogs.com/one-of-the-loveliest-blog-comments-hes-ever-received/
-2026-11-29T19:26:54.065359+00:00	My AI Can Say “Bless You.” I’d Also Like to Work. https://thecynicalnerd.bearblog.dev/my-ai-can-say-bless-you-id-also-like-to-work/
 2026-11-29T22:17:33.015332+00:00	I’m grieving my creativity https://sususol.bearblog.dev/im-grieving-my-creativity/
 2026-11-29T23:14:00+00:00	Tis the season for raincoats, hot cocoa and sweaters ☔️ ☕️ https://blog.dessy.me/happy-winter/
 2026-11-30T04:28:00+00:00	When friends change https://toska.bearblog.dev/when-friends-change/
-2026-11-30T07:33:15.486411+00:00	El Niño is making the day longer https://weatherlinguist.bearblog.dev/el-nino-is-making-the-day-longer/
+2026-11-30T09:09:36.429604+00:00	My Single Digit Readership Follow Up | Thank You https://livingkindfully.bearblog.dev/my-single-digit-readership-follow-up-thank-you/
+2026-11-30T13:22:53.604581+00:00	The moon is a great place for a data centre. https://itsme.bearblog.dev/the-moon-is-a-great-place-for-a-data-centre/
+2026-11-30T13:37:00+00:00	Being a Hopeful Skeptic https://ordinarythings.org/being-a-hopeful-skeptic/
+2026-11-30T13:47:12.373176+00:00	Eusocial Technologies https://womanyellsat.cloud/eusocial-technologies/
+2026-11-30T14:46:16.137074+00:00	Pokémon girls https://goyavoyage.bearblog.dev/pokemon-girls/
+2026-11-30T19:08:00+00:00	actually a human problem https://haydenramm.bearblog.dev/actually-a-human-problem/
+2026-11-30T19:20:00+00:00	Knowember https://pzumk.com/knowember/
+2026-11-30T19:57:20.503783+00:00	26’ Hunting Season + Notes on Hunting https://gowestyoungman.bearblog.dev/26huntingseasonnotesonhunting/
+2026-11-30T21:12:29.050141+00:00	Blogging is a hell of a ride https://robertbirming.com/blogging-hell-ride/
+2026-11-30T22:01:53.512518+00:00	Re: "Pokémon girls" by Goyavoyage's Den: The Horseshoe of Gender Essentialism https://trialandfailure.net/re-pokemon-girls-by-goyavoyages-den-the-horseshoe-of-gender-essentialism/

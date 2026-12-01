@@ -3,13 +3,6 @@
 # source = https://www.gamesindustry.biz/feed
 # description = twtxt conversion of https://www.gamesindustry.biz/feed
 
-2026-11-18T17:36:20+00:00	Arknights: Endfield named Google Play's best game of 2026 https://www.gamesindustry.biz/arknights-endfield-named-google-plays-best-game-of-2026
-2026-11-19T10:03:40+00:00	Rockstar and IWGB members issue closing arguments following conclusion of employment tribunal https://www.gamesindustry.biz/rockstar-and-iwgb-members-issue-closing-arguments-following-conclusion-of-employment-tribunal
-2026-11-19T10:32:50+00:00	The future of British gaming is more than just games | Opinion https://www.gamesindustry.biz/the-future-of-british-gaming-is-more-than-just-games-opinion
-2026-11-19T11:52:10+00:00	US Senate hearing examines child safety on Roblox, considers bipartisan bill to bypass forced arbitration https://www.gamesindustry.biz/us-senate-hearing-examines-child-safety-on-roblox-considers-bipartisan-bill-to-bypass-forced-arbitration
-2026-11-19T14:00:00+00:00	Call of Duty: Modern Warfare 4 debuts as top-selling game in US for October 2026 https://www.gamesindustry.biz/call-of-duty-modern-warfare-4-debuts-as-top-selling-game-in-us-for-october-2026
-2026-11-19T14:55:30+00:00	007 First Light wins GOTY at 2026 TIGA Awards, Dovetail Games takes home four accolades including Best Publisher https://www.gamesindustry.biz/007-first-light-wins-goty-at-2026-tiga-awards-dovetail-games-takes-home-four-accolades-including-best-publisher
-2026-11-19T15:15:00+00:00	Ubisoft lays off 166 staff in Montreal and Quebec studios https://www.gamesindustry.biz/ubisoft-lays-off-166-staff-in-montreal-and-quebec-studios
 2026-11-20T09:44:20+00:00	Phonopolis from Amanita Design wins Grand Prize at the DevGAMM Awards https://www.gamesindustry.biz/phonopolis-from-amanita-design-wins-grand-prize-at-the-devgamm-awards
 2026-11-20T10:07:40+00:00	IGN partners with Rockstar to host Official Strategy Guide for GTA 6 https://www.gamesindustry.biz/ign-partners-with-rockstar-to-host-official-strategy-guide-for-gta-6
 2026-11-20T10:21:10+00:00	Ubisoft launches Motherbrain, a new subsidiary focused on AI-driven "gameplay innovation" https://www.gamesindustry.biz/ubisoft-launches-motherbrain-a-new-subsidiary-focused-on-ai-driven-gameplay-innovation
@@ -53,3 +46,10 @@
 2026-11-27T14:39:00+00:00	Story of Seasons studio Marvelous offering voluntary resignations to reduce headcount by 65 roles https://www.gamesindustry.biz/story-of-seasons-studio-marvelous-offering-voluntary-resignations-to-reduce-headcount-by-65-roles
 2026-11-27T14:43:20+00:00	GTA 6's pirate PC ports: new tools, old problem | Opinion https://www.gamesindustry.biz/gta-6s-pirate-pc-ports-new-tools-old-problem-opinion
 2026-11-27T16:38:10+00:00	One week on, here's the impact GTA 6's launch had on the industry so far https://www.gamesindustry.biz/one-week-on-heres-the-impact-gta-6s-launch-had-on-the-industry-so-far
+2026-11-30T13:09:10+00:00	CD Projekt Red's Witcher IP experiences 44% revenue growth in Q3 https://www.gamesindustry.biz/cd-projekt-reds-witcher-ip-experiences-44-revenue-growth-in-q3
+2026-11-30T13:10:10+00:00	Rayman Legends Retold will "set up new foundations for future Rayman projects" https://www.gamesindustry.biz/rayman-legends-retold-will-set-up-new-foundations-for-future-rayman-projects
+2026-11-30T14:49:40+00:00	UK games media brand GameCentral shuts down after 23 years https://www.gamesindustry.biz/metros-gamecentral-shuts-down-after-23-years
+2026-11-30T16:43:50+00:00	Spec Ops The Line dev Yager files for bankruptcy https://www.gamesindustry.biz/spec-ops-the-line-dev-yager-files-for-bankruptcy
+2026-11-30T17:26:40+00:00	Grand Theft Auto 6 soundtrack becomes first game album to top the Billboard 200 https://www.gamesindustry.biz/grand-theft-auto-6-soundtrack-becomes-first-game-album-to-top-the-billboard-200
+2026-11-30T18:35:30+00:00	GTA 6 accounted for over 40% of all US PS5 and global Xbox Series playtime in its launch week https://www.gamesindustry.biz/gta-6-accounted-for-over-40-of-all-us-ps5-and-global-xbox-series-playtime-in-its-launch-week
+2026-11-30T20:53:30+00:00	Build a Rocket Boy allegedly sues YouTuber for nearly $200 million over MindsEye's failure https://www.gamesindustry.biz/build-a-rocket-boy-allegedly-sues-youtuber-for-nearly-200-million-over-mindseyes-failure
