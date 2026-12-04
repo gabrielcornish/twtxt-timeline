@@ -3,12 +3,6 @@
 # source = https://www.gamesindustry.biz/feed
 # description = twtxt conversion of https://www.gamesindustry.biz/feed
 
-2026-11-25T09:15:50+00:00	Gravity Well enters hibernation after failing to secure funding https://www.gamesindustry.biz/gravity-well-enters-hibernation-after-failing-to-secure-funding
-2026-11-25T12:43:40+00:00	Unreal Engine 6 won't include Blueprints or Actor Gameplay Framework https://www.gamesindustry.biz/unreal-engine-6-wont-include-blueprints-or-actor-gameplay-framework
-2026-11-25T13:09:40+00:00	Analyst: Don't expect hardware price cuts until at least 2028 https://www.gamesindustry.biz/analyst-dont-expect-hardware-price-cuts-until-at-least-2028
-2026-11-25T14:55:50+00:00	Gaming sector to benefit from funding package of over £45m as part of Creative Industries Sector Plan https://www.gamesindustry.biz/gaming-sector-to-benefit-from-funding-package-of-over-45m-as-part-of-creative-industries-sector-plan
-2026-11-25T15:48:30+00:00	"You'd be nuts to take on all of that in the first project, and yet here we are" – How Playground is finally making good on an all-new Fable https://www.gamesindustry.biz/youd-be-nuts-to-take-on-all-of-that-in-the-first-project-and-yet-here-we-are-how-playground-is-finally-making-good-on-an-all-new-fable
-2026-11-25T17:19:20+00:00	Capcom will shut down Exoprimal servers in September 2027 https://www.gamesindustry.biz/capcom-will-shut-down-exoprimal-servers-in-september-2027
 2026-11-25T18:03:10+00:00	Roblox signs licensing deal with PRS for Music https://www.gamesindustry.biz/roblox-signs-licensing-deal-with-prs-for-music
 2026-11-25T20:19:40+00:00	Report claims Ubisoft staff must justify not using generative AI in pitches https://www.gamesindustry.biz/ubisoft-staff-must-justify-not-using-generative-ai-in-pitches-report-claims
 2026-11-25T20:48:20+00:00	EA Sports FC 27 adds AI-recreated voice of late commentator John Motson https://www.gamesindustry.biz/ea-sports-fc-27-adds-ai-recreated-voice-of-late-commentator-john-motson
@@ -53,3 +47,9 @@
 2026-12-03T15:51:40+00:00	The old ways of doing things in the games industry are dying – studio collectives offer an alternative path forward https://www.gamesindustry.biz/the-old-ways-of-doing-things-in-the-games-industry-are-dying-studio-collectives-offer-an-alternative-path-forward
 2026-12-03T16:11:20+00:00	Media publisher Future says its gaming brands are "in transition" as it posts £202m loss https://www.gamesindustry.biz/media-publisher-future-says-its-gaming-brands-are-in-transition-as-it-posts-202m-loss
 2026-12-04T08:51:30+00:00	Jobs roundup: December 2026 | Twin Harbour Interactive appoints Philip Brook as CEO https://www.gamesindustry.biz/jobs-roundup-december-2026-twin-harbour-interactive-appoints-philip-brook-as-ceo
+2026-12-04T11:10:00+00:00	Steam's slop problem won't be solved by an algorithm | Opinion https://www.gamesindustry.biz/steams-slop-problem-wont-be-solved-by-an-algorithm-opinion
+2026-12-04T11:14:00+00:00	Godot partner firm W4 Games donates commercial console porting technology to Godot Foundation https://www.gamesindustry.biz/godot-partner-firm-w4-games-donates-commercial-console-porting-technology-to-godot-foundation
+2026-12-04T12:15:50+00:00	Playtika reduces headcount by 15% for second time this year, around 375 jobs at risk https://www.gamesindustry.biz/playtika-reduces-headcount-by-15-for-second-time-this-year-around-375-jobs-at-risk
+2026-12-04T14:15:50+00:00	Activision acquires Methodical Games to lead development on next Halo title https://www.gamesindustry.biz/activision-acquires-methodical-games-to-lead-development-on-next-halo-title
+2026-12-04T15:12:20+00:00	45% of UK children spend money on loot boxes according to government research; four-point plan implemented to strengthen safeguards https://www.gamesindustry.biz/45-of-uk-children-spend-money-on-loot-boxes-according-to-government-research-four-point-plan-implemented-to-strengthen-safeguards
+2026-12-04T17:05:00+00:00	"They're making entertainment in a factory, not a studio" – veteran execs Bing Gordon and Danny Bilson on AI tools, education, and the benefits of the Hollywood model https://www.gamesindustry.biz/theyre-making-entertainment-in-a-factory-not-a-studio-veteran-execs-bing-gordon-and-danny-bilson-on-ai-tools-education-and-the-benefits-of-the-hollywood-model

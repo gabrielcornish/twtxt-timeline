@@ -4,22 +4,22 @@
 # description = twtxt conversion of https://bearblog.dev/discover/feed/
 
 2026-12-01T16:43:09.078915+00:00	My Mom Beat Cancer! https://blog.absurdpirate.com/my-mom-beat-cancer/
-2026-12-01T19:37:00+00:00	Dedicember, a gift for your favorite blogger https://robertbirming.com/dedicember/
 2026-12-02T13:17:09.311407+00:00	The promise of greatness. https://itsme.bearblog.dev/the-promise-of-greatness/
-2026-12-02T14:44:00+00:00	234. Everything does not need a reboot: thoughts about nostalgia and reality https://marblethoughts.bearblog.dev/everything-does-not-need-a-reboot/
 2026-12-02T15:47:00+00:00	LINUX Fedora Keys https://blog.amilie.dev/linux-fedora-keys/
-2026-12-02T16:48:00+00:00	...a quick hello from cozy London. https://coreyblogs.com/a-quick-hello-from-cozy-london/
-2026-12-02T19:53:49.410344+00:00	Adeus, Substack https://bruja.bearblog.dev/adeus-substack/
 2026-12-03T02:21:00+00:00	The School on Tulalip Bay https://cultnorthwest.com/the-school-on-tulalip-bay/
 2026-12-03T05:53:00+00:00	Survivorship Bias for Survivors https://www.jenn.site/survivorship-bias-for-survivors/
 2026-12-03T06:19:59.393289+00:00	I can't keep your writing away from AI. https://jetgirl.art/i-cant-keep-your-writing-away-from-ai/
 2026-12-03T12:22:00+00:00	Phat Ass & Fast Divorce https://abloggymess.com/phat-ass-fast-divorce/
 2026-12-03T12:40:00+00:00	I made a Cookie Clicker clone for my workplace intranet https://annoflo.net/becher-clicker/
-2026-12-03T12:40:57.559167+00:00	vamos de blogmas https://th.blog.br/vamos-de-blogmas/
 2026-12-03T14:57:00+00:00	too woke for bad santa https://kelsey.bearblog.dev/too-woke-for-bad-santa/
 2026-12-03T16:34:00+00:00	I don't understand corporate people https://blighttown.bearblog.dev/i-dont-understand-corporate-people/
 2026-12-03T18:10:34.497093+00:00	Dedicember - James Zhan https://onlinegoddess.net/2026/12/dedicember-james-zhan/
+2026-12-03T20:24:57.518005+00:00	Missed a spot https://robertbirming.com/missed-a-spot/
 2026-12-03T20:34:00+00:00	why I'm deleting my Instagram https://blog.hyeonje.website/why-im-deleting-my-instagram/
 2026-12-04T02:52:22.855438+00:00	We're Surviving, Not Living https://elliesunsettledmind.bearblog.dev/were-surviving-not-living/
 2026-12-04T04:31:00+00:00	Method Acting https://www.jenn.site/method-acting/
 2026-12-04T05:56:00+00:00	Sobre Dostoiévski e avidez https://kurozu-cho.bearblog.dev/dostoievski-e-avidez/
+2026-12-04T08:21:03.396408+00:00	I'm sort of ok with stuff now https://tism.help/im-sort-of-ok-with-stuff-now/
+2026-12-04T11:39:28.261261+00:00	Extinction event: programmers https://itsme.bearblog.dev/extinction-event-programmers/
+2026-12-04T13:43:25.587975+00:00	proper interior design for fantasy species https://blog.avas.space/proper-interior-design-for-fantasy-species/
+2026-12-04T14:37:05.679325+00:00	Quit Posing for Video Titles, You Lunatics https://galacticman.bearblog.dev/quit-posing-for-video-titles-you-lunatics/
