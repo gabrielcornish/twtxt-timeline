@@ -3,7 +3,6 @@
 # source = https://www.gamesindustry.biz/feed
 # description = twtxt conversion of https://www.gamesindustry.biz/feed
 
-2026-11-24T15:28:00+00:00	"You are still taking 100% of the risk" – Why Cairn dev The Game Bakers backs self-publishing for all but the smallest developers https://www.gamesindustry.biz/you-are-still-taking-100-of-the-risk-why-cairn-dev-the-game-bakers-backs-self-publishing-for-all-but-the-smallest-developers
 2026-11-25T09:15:50+00:00	Gravity Well enters hibernation after failing to secure funding https://www.gamesindustry.biz/gravity-well-enters-hibernation-after-failing-to-secure-funding
 2026-11-25T12:43:40+00:00	Unreal Engine 6 won't include Blueprints or Actor Gameplay Framework https://www.gamesindustry.biz/unreal-engine-6-wont-include-blueprints-or-actor-gameplay-framework
 2026-11-25T13:09:40+00:00	Analyst: Don't expect hardware price cuts until at least 2028 https://www.gamesindustry.biz/analyst-dont-expect-hardware-price-cuts-until-at-least-2028
@@ -46,10 +45,11 @@
 2026-12-02T16:00:00+00:00	Drop Duchy publisher The Arcade Crew folds into parent Dotemu to "benefit from the large audience Dotemu has grown" https://www.gamesindustry.biz/drop-duchy-publisher-the-arcade-crew-folds-into-parent-dotemu-to-benefit-from-the-large-audience-dotemu-has-grown
 2026-12-02T19:00:00+00:00	Xbox announces raft of dev features including faster approvals, AI-ready workflows and easier distribution to playtesters and reviewers https://www.gamesindustry.biz/xbox-announces-raft-of-dev-features-including-faster-approvals-ai-ready-workflows-and-easier-distribution-to-playtesters-and-reviewers
 2026-12-02T19:00:00+00:00	Microsoft's latest developer update makes changes to Xbox Achievements https://www.gamesindustry.biz/microsofts-latest-developer-update-makes-changes-to-xbox-achievements
-2026-12-03T08:46:30+00:00	Twitch CEO Dan Clancy steps down, wants "time to explore" other ventures https://www.gamesindustry.biz/twitch-ceo-dan-clancy-steps-down-wants-time-to-explore-other-ventures
+2026-12-03T08:46:30+00:00	Twitch appoints Stephen Gillett as CEO following departure of Dan Clancy https://www.gamesindustry.biz/twitch-ceo-dan-clancy-steps-down-wants-time-to-explore-other-ventures
 2026-12-03T10:26:30+00:00	British Esports Federation and Loughborough University form parliamentary group to support UK esports https://www.gamesindustry.biz/british-esports-federation-and-loughborough-university-form-parliamentary-group-to-support-uk-esports
 2026-12-03T11:00:00+00:00	Does AI cloning mean the end of simple games? | Opinion https://www.gamesindustry.biz/does-ai-cloning-mean-the-end-of-simple-games-opinion
 2026-12-03T13:05:30+00:00	Sensor Tower: People playing games other than GTA 6 dropped 38% on PlayStation and 25% on Xbox 11 days following launch https://www.gamesindustry.biz/sensor-tower-people-playing-games-other-than-gta-6-dropped-38-on-playstation-and-25-on-xbox-11-days-following-launch
 2026-12-03T14:58:20+00:00	Dino Patti: "Playdead's lawyers were ruthless bulldogs, and I have a notebook full of lies, exaggerations and attempts to confuse the judge" https://www.gamesindustry.biz/dino-patti-playdeads-lawyers-were-ruthless-bulldogs-and-i-have-a-notebook-full-of-lies-exaggerations-and-attempts-to-confuse-the-judge
 2026-12-03T15:51:40+00:00	The old ways of doing things in the games industry are dying – studio collectives offer an alternative path forward https://www.gamesindustry.biz/the-old-ways-of-doing-things-in-the-games-industry-are-dying-studio-collectives-offer-an-alternative-path-forward
 2026-12-03T16:11:20+00:00	Media publisher Future says its gaming brands are "in transition" as it posts £202m loss https://www.gamesindustry.biz/media-publisher-future-says-its-gaming-brands-are-in-transition-as-it-posts-202m-loss
+2026-12-04T08:51:30+00:00	Jobs roundup: December 2026 | Twin Harbour Interactive appoints Philip Brook as CEO https://www.gamesindustry.biz/jobs-roundup-december-2026-twin-harbour-interactive-appoints-philip-brook-as-ceo
