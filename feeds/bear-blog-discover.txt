@@ -3,7 +3,6 @@
 # source = https://bearblog.dev/discover/feed/
 # description = twtxt conversion of https://bearblog.dev/discover/feed/
 
-2026-12-03T14:57:00+00:00	too woke for bad santa https://kelsey.bearblog.dev/too-woke-for-bad-santa/
 2026-12-03T16:34:00+00:00	I don't understand corporate people https://blighttown.bearblog.dev/i-dont-understand-corporate-people/
 2026-12-04T02:52:22.855438+00:00	We're Surviving, Not Living https://elliesunsettledmind.bearblog.dev/were-surviving-not-living/
 2026-12-04T11:39:28.261261+00:00	Extinction event: programmers https://itsme.bearblog.dev/extinction-event-programmers/
@@ -12,14 +11,15 @@
 2026-12-04T21:26:10.317836+00:00	eBooks, Physical Paper Books, and Whatnot - a Librarian Considers https://radiolefty.bearblog.dev/ebooks-physical-paper-books-and-whatnot/
 2026-12-05T00:53:00+00:00	My Body, Betrayed. https://deepwells.bearblog.dev/my-body-betrayed/
 2026-12-05T02:49:00+00:00	Paradox seems to be an AI slop house now https://blog.lauramichet.com/paradox-seems-to-be-an-ai-slop-house-now/
-2026-12-05T03:11:00+00:00	Rigorously Tested, Barely Trained https://blog.dessy.me/rigorously-tested-barely-trained/
 2026-12-05T06:03:00+00:00	The Esoteric Purpose of Slutcon https://www.jenn.site/the-esoteric-purpose-of-slutcon/
 2026-12-05T08:46:48.681919+00:00	I want to stop using Reddit and YouTube https://dead-internet.bearblog.dev/i-want-to-stop-using-reddit-and-youtube/
-2026-12-05T10:34:00+00:00	still here somehow https://bowlofmisua.bearblog.dev/still-here-somehow/
 2026-12-05T11:43:50.971543+00:00	Hard to Find https://magnusps.dev/hard-to-find/
-2026-12-05T16:42:00+00:00	Is Being Overly Understanding Killing My Self-Worth? https://elliesunsettledmind.bearblog.dev/is-being-overly-understanding-killing-my-self-worth/
 2026-12-05T17:57:13.777023+00:00	what do i want to draw? https://blog.platinumtulip.net/what-do-i-want-to-draw/
 2026-12-05T18:22:00+00:00	For the love of men https://writeitdown.bearblog.dev/for-the-love-of-men/
-2026-12-05T19:55:00+00:00	Keeping a Personal Memory for AI Agents Current https://kumbara.bearblog.dev/keeping-a-personal-ai-memory-current/
+2026-12-05T18:39:00+00:00	Listen to "Highway to Hell" by Star Moles https://clippingsilver.com/listen-to-highway-to-hell-by-star-moles/
 2026-12-05T20:29:14.138992+00:00	The Feral Kitten Who Came To Stay https://onlinegoddess.net/2026/12/the-feral-kitten-who-came-to-stay/
 2026-12-05T23:16:59.940784+00:00	Evening in Brooklyn https://tinyflourish.bearblog.dev/evening-in-brooklyn/
+2026-12-06T02:43:00+00:00	What if I made $500k annually? https://dead-internet.bearblog.dev/what-if-i-made-500k-annually/
+2026-12-06T04:21:40.050507+00:00	Inside Datadome's Interstitial Module 872 VM - v1.33.1 https://hendrvx.bearblog.dev/inside-datadomes-interstitial-module-872-vm-v1331/
+2026-12-06T05:38:00+00:00	Your License, Their Lead: How ICE Still Uses Washington's DMV Data https://cultnorthwest.com/ice-wa-dmv/
+2026-12-06T06:13:00+00:00	Losing a tooth https://mattervsspirit.bearblog.dev/losing-a-tooth/
