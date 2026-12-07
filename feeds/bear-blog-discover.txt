@@ -3,9 +3,6 @@
 # source = https://bearblog.dev/discover/feed/
 # description = twtxt conversion of https://bearblog.dev/discover/feed/
 
-2026-12-04T11:39:28.261261+00:00	Extinction event: programmers https://itsme.bearblog.dev/extinction-event-programmers/
-2026-12-04T21:26:10.317836+00:00	eBooks, Physical Paper Books, and Whatnot - a Librarian Considers https://radiolefty.bearblog.dev/ebooks-physical-paper-books-and-whatnot/
-2026-12-05T02:49:00+00:00	Paradox seems to be an AI slop house now https://blog.lauramichet.com/paradox-seems-to-be-an-ai-slop-house-now/
 2026-12-05T08:46:48.681919+00:00	I want to stop using Reddit and YouTube https://dead-internet.bearblog.dev/i-want-to-stop-using-reddit-and-youtube/
 2026-12-05T18:22:00+00:00	For the love of men https://writeitdown.bearblog.dev/for-the-love-of-men/
 2026-12-05T20:29:14.138992+00:00	The Feral Kitten Who Came To Stay https://onlinegoddess.net/2026/12/the-feral-kitten-who-came-to-stay/
@@ -20,6 +17,9 @@
 2026-12-06T17:07:00+00:00	Bearblog's #1 hopeless romantic https://tuesdaynight.blog/bearblogs-1-hopeless-romantic/
 2026-12-06T17:12:39.055496+00:00	looking ahead to 2027 https://blog.platinumtulip.net/looking-ahead-to-2027/
 2026-12-06T19:03:00+00:00	Dedicember: Véronique https://alieniloquy.bearblog.dev/dedicember/
-2026-12-06T23:39:00+00:00	Who Do You Call? Jurisdiction & Missing Indigenous People https://cultnorthwest.com/jurisdiction-maze/
 2026-12-07T00:15:16.873961+00:00	Sometimes I Wish I Knew Less About Celebrities https://elliesunsettledmind.bearblog.dev/sometimes-i-wish-i-knew-less-about-celebrities/
-2026-12-07T01:00:00+00:00	Data Is Money Now - We Should Treat It That Way https://www.hardrefresh.life/data-is-money-now-we-should-treat-it-that-way/
+2026-12-07T03:11:00+00:00	Early December Thoughts https://blog.dessy.me/early-december-thoughts/
+2026-12-07T04:53:00+00:00	Advent I https://rpec.net/advent-i/
+2026-12-07T04:56:00+00:00	I finished Queen's Domain https://blog.lauramichet.com/i-finished-queens-domain/
+2026-12-07T07:18:39.790374+00:00	keeping time https://venado.bearblog.dev/keeping-time/
+2026-12-07T10:07:00+00:00	Looking up for the wind: ERA5 and wind resource assessment in the Andes https://weatherlinguist.bearblog.dev/looking-up-for-the-wind-era5-and-wind-resource-assessment-in-the-andes/

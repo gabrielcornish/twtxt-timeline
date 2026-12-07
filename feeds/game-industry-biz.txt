@@ -3,8 +3,6 @@
 # source = https://www.gamesindustry.biz/feed
 # description = twtxt conversion of https://www.gamesindustry.biz/feed
 
-2026-11-25T18:03:10+00:00	Roblox signs licensing deal with PRS for Music https://www.gamesindustry.biz/roblox-signs-licensing-deal-with-prs-for-music
-2026-11-25T20:19:40+00:00	Report claims Ubisoft staff must justify not using generative AI in pitches https://www.gamesindustry.biz/ubisoft-staff-must-justify-not-using-generative-ai-in-pitches-report-claims
 2026-11-25T20:48:20+00:00	EA Sports FC 27 adds AI-recreated voice of late commentator John Motson https://www.gamesindustry.biz/ea-sports-fc-27-adds-ai-recreated-voice-of-late-commentator-john-motson
 2026-11-26T10:07:50+00:00	GTA 6 launch drives combined 2.3m downloads of franchise's mobile ports, according to AppMagic https://www.gamesindustry.biz/gta-6-launch-drives-combined-23m-downloads-of-franchises-mobile-ports-according-to-appmagic
 2026-11-26T11:55:50+00:00	NielsenIQ: GTA 6 boosts UK games retail revenue by 99% to £142m during launch period https://www.gamesindustry.biz/nielseniq-gta-6-boosts-uk-games-retail-revenue-by-99-to-142m-during-launch-period
@@ -53,3 +51,5 @@
 2026-12-04T14:15:50+00:00	Activision acquires Methodical Games to lead development on next Halo title https://www.gamesindustry.biz/activision-acquires-methodical-games-to-lead-development-on-next-halo-title
 2026-12-04T15:12:20+00:00	45% of UK children spend money on loot boxes according to government research; four-point plan implemented to strengthen safeguards https://www.gamesindustry.biz/45-of-uk-children-spend-money-on-loot-boxes-according-to-government-research-four-point-plan-implemented-to-strengthen-safeguards
 2026-12-04T17:05:00+00:00	"They're making entertainment in a factory, not a studio" – veteran execs Bing Gordon and Danny Bilson on AI tools, education, and the benefits of the Hollywood model https://www.gamesindustry.biz/theyre-making-entertainment-in-a-factory-not-a-studio-veteran-execs-bing-gordon-and-danny-bilson-on-ai-tools-education-and-the-benefits-of-the-hollywood-model
+2026-12-07T09:00:00+00:00	UK Employment Rights Act 2025: Unfair dismissal reform is almost here – and it will change how games companies hire, manage, and part ways with staff https://www.gamesindustry.biz/uk-employment-rights-act-2025-unfair-dismissal-reform-is-almost-here-and-it-will-change-how-games-companies-hire-manage-and-part-ways-with-staff
+2026-12-07T09:28:20+00:00	Rockstar donates "unique body" of GTA 6 development archive to National Library of France https://www.gamesindustry.biz/rockstar-donates-unique-body-of-gta-6-development-documents-to-national-library-of-france
