@@ -3,10 +3,6 @@
 # source = https://www.gamesindustry.biz/feed
 # description = twtxt conversion of https://www.gamesindustry.biz/feed
 
-2026-11-27T14:43:20+00:00	GTA 6's pirate PC ports: new tools, old problem | Opinion https://www.gamesindustry.biz/gta-6s-pirate-pc-ports-new-tools-old-problem-opinion
-2026-11-27T16:38:10+00:00	One week on, here's the impact GTA 6's launch had on the industry so far https://www.gamesindustry.biz/one-week-on-heres-the-impact-gta-6s-launch-had-on-the-industry-so-far
-2026-11-30T13:09:10+00:00	CD Projekt Red's Witcher IP experiences 44% revenue growth in Q3 https://www.gamesindustry.biz/cd-projekt-reds-witcher-ip-experiences-44-revenue-growth-in-q3
-2026-11-30T13:10:10+00:00	Rayman Legends Retold will "set up new foundations for future Rayman projects" https://www.gamesindustry.biz/rayman-legends-retold-will-set-up-new-foundations-for-future-rayman-projects
 2026-11-30T14:49:40+00:00	UK games media brand GameCentral shuts down after 23 years https://www.gamesindustry.biz/metros-gamecentral-shuts-down-after-23-years
 2026-11-30T16:43:50+00:00	Spec Ops The Line dev Yager files for bankruptcy https://www.gamesindustry.biz/spec-ops-the-line-dev-yager-files-for-bankruptcy
 2026-11-30T17:26:40+00:00	Grand Theft Auto 6 soundtrack becomes first game album to top the Billboard 200 https://www.gamesindustry.biz/grand-theft-auto-6-soundtrack-becomes-first-game-album-to-top-the-billboard-200
@@ -53,3 +49,7 @@
 2026-12-08T12:55:50+00:00	UK social media ban excludes gaming, but bars YouTube, Twitch and Discord for under-16s https://www.gamesindustry.biz/uk-social-media-ban-excludes-gaming-but-bars-youtube-twitch-and-discord-for-under-16s
 2026-12-08T15:00:20+00:00	IGN Entertainment launches indie showcase event in February, to run across IGN, Eurogamer and Rock Paper Shotgun https://www.gamesindustry.biz/ign-entertainment-launches-indie-showcase-event-in-february-to-run-across-ign-eurogamer-and-rock-paper-shotgun
 2026-12-08T17:22:10+00:00	BAFTA Game Awards longlist includes Horses, Mixtape, Big Walk and Galactic Racer alongside GTA 6 and Ocarina of Time https://www.gamesindustry.biz/bafta-game-awards-longlist-includes-horses-mixtape-big-walk-and-galactic-racer-alongside-gta-6-and-ocarina-of-time
+2026-12-09T08:19:50+00:00	South of Midnight to be adapted for TV by the Obama's media company Higher Ground Productions https://www.gamesindustry.biz/south-of-midnight-to-be-adapted-for-tv-by-the-obamas-media-company-higher-ground-productions
+2026-12-09T09:59:40+00:00	CDPR developing internal AI tools for efficiency, "everything the player sees and experiences is created by people for people" https://www.gamesindustry.biz/cdpr-developing-internal-ai-tools-for-efficiency-everything-the-player-sees-and-experiences-is-created-by-people-for-people
+2026-12-09T10:57:30+00:00	"The market hasn't disappeared; it's become more selective" – the signs of hope in games recruitment https://www.gamesindustry.biz/the-market-hasnt-disappeared-its-become-more-selective-the-signs-of-hope-in-games-recruitment-1
+2026-12-09T12:09:20+00:00	Paradox explains how AI is used in development workflows following Crusader Kings 3 DLC backlash https://www.gamesindustry.biz/paradox-explains-how-ai-is-used-in-development-workflows-following-crusader-kings-3-dlc-backlash
