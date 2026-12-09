@@ -3,23 +3,23 @@
 # source = https://bearblog.dev/discover/feed/
 # description = twtxt conversion of https://bearblog.dev/discover/feed/
 
-2026-12-05T08:46:48.681919+00:00	I want to stop using Reddit and YouTube https://dead-internet.bearblog.dev/i-want-to-stop-using-reddit-and-youtube/
-2026-12-05T20:29:14.138992+00:00	The Feral Kitten Who Came To Stay https://onlinegoddess.net/2026/12/the-feral-kitten-who-came-to-stay/
-2026-12-06T07:23:13.057462+00:00	open internet is dying https://skuka.online/open-internet-is-dying/
-2026-12-06T11:40:27.899222+00:00	Amazing coding breakthrough. https://itsme.bearblog.dev/amazing-coding-breakthrough/
 2026-12-06T14:50:00+00:00	sometimes, just sometimes, enshittification can be positive https://pinewind.bearblog.dev/sometimes-just-sometimes-enshittification-can-be-positive/
 2026-12-06T15:44:00+00:00	⭐ won't you celebrate with me https://tiramisu.bearblog.dev/celebrate/
-2026-12-06T17:07:00+00:00	Bearblog's #1 hopeless romantic https://tuesdaynight.blog/bearblogs-1-hopeless-romantic/
-2026-12-07T00:15:16.873961+00:00	Sometimes I Wish I Knew Less About Celebrities https://elliesunsettledmind.bearblog.dev/sometimes-i-wish-i-knew-less-about-celebrities/
-2026-12-07T09:49:00+00:00	I Hate That My Period Influences My Thoughts and Behaviour https://selggiw.bearblog.dev/i-hate-that-my-period-influences-my-thoughts-and-behaviour/
-2026-12-07T14:27:55.901517+00:00	Veganism and imperfection https://teunvanson.eu/veganism-and-imperfection/
 2026-12-07T14:40:00+00:00	...snapshots from London! https://coreyblogs.com/snapshots-from-london/
-2026-12-07T14:54:00+00:00	i haunt the house i grew up in https://valentine.bearblog.dev/i-haunt-the-house-i-grew-up-in/
 2026-12-07T15:25:45.586130+00:00	how many creams with coffee, how many children to have https://staircasewit.bearblog.dev/how-many-creams-with-coffee-how-many-children-to-have/
 2026-12-07T15:53:09.935611+00:00	The Worst Thing That Could Happen. https://yoink.bearblog.dev/the-worst-thing-that-could-happen/
 2026-12-07T18:02:24.799371+00:00	What’s the Point of a Blog Nobody Reads? https://savvynormie.com/whats-the-point-of-a-blog-nobody-reads/
 2026-12-07T21:20:02.783971+00:00	wanting to play while being crushed by illness and grief https://msquixotic.bearblog.dev/wanting-to-play-while-being-crushed-by-illness-and-grief/
 2026-12-07T23:23:00+00:00	I am no longer using Letterboxd https://blog.enceledean.com/i-am-no-longer-using-letterboxd/
 2026-12-08T04:53:00+00:00	My double life https://toska.bearblog.dev/my-double-life/
+2026-12-08T05:56:00+00:00	Survivorship Bias for Community Drama https://www.jenn.site/survivorship-bias-for-community-drama/
 2026-12-08T06:22:00+00:00	挑选喜欢的长辈过节 https://nostalgia.bearblog.dev/elders/
-2026-12-08T07:01:00+00:00	Lighthouse VR on Linux with Monado https://frogwizard.bearblog.dev/monado-vr-linux/
+2026-12-08T07:33:31.728059+00:00	Fucked up my whole deal playing Funeral for the Sun https://blog.lauramichet.com/fucked-up-my-whole-deal-playing-funeral-for-the-sun/
+2026-12-08T11:43:36.585042+00:00	Reddit Schmeddit https://itsme.bearblog.dev/reddit-schmeddit/
+2026-12-08T14:33:09.116047+00:00	...18 questions with Bear Blog creator Herman Martinus! https://coreyblogs.com/18-questions-with-bear-blog-creator-herman-martinus/
+2026-12-08T15:07:09.327649+00:00	Re: Comments and emails https://blog.absurdpirate.com/re-comments-and-emails/
+2026-12-08T17:43:25.265782+00:00	Software drove me insane https://graybeard.ing/software-drove-me-insane/
+2026-12-08T19:10:00+00:00	Minimal Prep or another post telling you to "Just run it!" https://againstthecultofthecommodity.bearblog.dev/minimal-prep-or-another-post-telling-you-to-just-run-it/
+2026-12-08T19:21:35.885824+00:00	36 Memorable Character Names https://yourloyaladvisor.com/36-memorable-character-names/
+2026-12-08T21:39:45.244923+00:00	Petal-Wing Eyes in TouchDesigner... https://taylorvtechartlog.bearblog.dev/petal-wing-eyes-in-touchdesigner/
+2026-12-08T23:13:00+00:00	CONTENT CONTENT CONTENT https://elmc.at/content/

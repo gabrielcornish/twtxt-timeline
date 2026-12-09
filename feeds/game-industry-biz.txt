@@ -3,8 +3,6 @@
 # source = https://www.gamesindustry.biz/feed
 # description = twtxt conversion of https://www.gamesindustry.biz/feed
 
-2026-11-27T12:55:20+00:00	Indie puzzle adventure Rhell beats GTA 6 to win Best Game Made in The North at the Game Republic Awards https://www.gamesindustry.biz/indie-puzzle-adventure-rhell-beats-gta-6-to-win-best-game-made-in-the-north-at-the-game-republic-awards
-2026-11-27T14:39:00+00:00	Story of Seasons studio Marvelous offering voluntary resignations to reduce headcount by 65 roles https://www.gamesindustry.biz/story-of-seasons-studio-marvelous-offering-voluntary-resignations-to-reduce-headcount-by-65-roles
 2026-11-27T14:43:20+00:00	GTA 6's pirate PC ports: new tools, old problem | Opinion https://www.gamesindustry.biz/gta-6s-pirate-pc-ports-new-tools-old-problem-opinion
 2026-11-27T16:38:10+00:00	One week on, here's the impact GTA 6's launch had on the industry so far https://www.gamesindustry.biz/one-week-on-heres-the-impact-gta-6s-launch-had-on-the-industry-so-far
 2026-11-30T13:09:10+00:00	CD Projekt Red's Witcher IP experiences 44% revenue growth in Q3 https://www.gamesindustry.biz/cd-projekt-reds-witcher-ip-experiences-44-revenue-growth-in-q3
@@ -53,3 +51,5 @@
 2026-12-08T09:09:00+00:00	Former Blizzard CCO announces closure of Bonfire Studios as developer runs out of money https://www.gamesindustry.biz/former-blizzard-cco-announces-closure-of-bonfire-studios-as-developer-runs-out-of-money
 2026-12-08T11:26:30+00:00	Square Enix Collective returns to "work with content originating beyond Japan" https://www.gamesindustry.biz/square-enix-collective-returns-to-work-with-content-originating-beyond-japan
 2026-12-08T12:55:50+00:00	UK social media ban excludes gaming, but bars YouTube, Twitch and Discord for under-16s https://www.gamesindustry.biz/uk-social-media-ban-excludes-gaming-but-bars-youtube-twitch-and-discord-for-under-16s
+2026-12-08T15:00:20+00:00	IGN Entertainment launches indie showcase event in February, to run across IGN, Eurogamer and Rock Paper Shotgun https://www.gamesindustry.biz/ign-entertainment-launches-indie-showcase-event-in-february-to-run-across-ign-eurogamer-and-rock-paper-shotgun
+2026-12-08T17:22:10+00:00	BAFTA Game Awards longlist includes Horses, Mixtape, Big Walk and Galactic Racer alongside GTA 6 and Ocarina of Time https://www.gamesindustry.biz/bafta-game-awards-longlist-includes-horses-mixtape-big-walk-and-galactic-racer-alongside-gta-6-and-ocarina-of-time
