@@ -3,23 +3,23 @@
 # source = https://bearblog.dev/discover/feed/
 # description = twtxt conversion of https://bearblog.dev/discover/feed/
 
-2026-12-06T15:44:00+00:00	⭐ won't you celebrate with me https://tiramisu.bearblog.dev/celebrate/
-2026-12-07T18:02:24.799371+00:00	What’s the Point of a Blog Nobody Reads? https://savvynormie.com/whats-the-point-of-a-blog-nobody-reads/
-2026-12-07T21:20:02.783971+00:00	wanting to play while being crushed by illness and grief https://msquixotic.bearblog.dev/wanting-to-play-while-being-crushed-by-illness-and-grief/
-2026-12-08T04:53:00+00:00	My double life https://toska.bearblog.dev/my-double-life/
 2026-12-08T11:43:36.585042+00:00	Reddit Schmeddit https://itsme.bearblog.dev/reddit-schmeddit/
 2026-12-08T14:33:09.116047+00:00	...18 questions with Bear Blog creator Herman Martinus! https://coreyblogs.com/18-questions-with-bear-blog-creator-herman-martinus/
-2026-12-08T15:07:09.327649+00:00	Re: Comments and emails https://blog.absurdpirate.com/re-comments-and-emails/
 2026-12-08T17:43:25.265782+00:00	Software drove me insane https://graybeard.ing/software-drove-me-insane/
-2026-12-08T19:21:35.885824+00:00	36 Memorable Character Names https://yourloyaladvisor.com/36-memorable-character-names/
 2026-12-08T20:33:37.663990+00:00	I miss talking to somebody https://lifebythesea.bearblog.dev/i-miss-talking-to-somebody/
 2026-12-08T23:13:00+00:00	CONTENT CONTENT CONTENT https://elmc.at/content/
-2026-12-09T04:57:25.675058+00:00	online reviews of famous british novel about social class (1887) https://cherrysroom.bearblog.dev/online-reviews-of-famous-british-novel-about-social-class-1887/
 2026-12-09T07:51:00+00:00	The bamboo cubicle https://robertbirming.com/bamboo-cubicle/
-2026-12-09T10:29:00+00:00	as it should be https://jennfrank.bearblog.dev/as-it-should-be/
-2026-12-09T15:04:00+00:00	...how to unf*ck a day in 10 easy steps. https://coreyblogs.com/how-to-unfck-a-day-in-10-easy-steps/
+2026-12-09T15:04:00+00:00	...how to unf*ck a day in 10 easy steps. [Updated] https://coreyblogs.com/how-to-unfck-a-day-in-10-easy-steps/
 2026-12-09T16:01:00+00:00	UNBEATABLE - 1 Year Later. https://meltingcomet.com/unbeatable-1-year-later/
 2026-12-09T16:06:54.192862+00:00	What More Could You Possibly Want? https://fatherlasher.bearblog.dev/what-more-could-you-possibly-want/
-2026-12-09T21:09:00+00:00	灵魂的边界：孤独、透明与补完 https://shreckoner.bearblog.dev/1085/
 2026-12-09T21:27:00+00:00	In Praise of Janky Games https://idraluna-archives.bearblog.dev/in-praise-of-janky-games/
-2026-12-09T23:28:00.309553+00:00	Ethos: Game Texts as Texts, Part II https://jaredsinclair.bearblog.dev/ethos-game-texts-as-texts-part-ii/
+2026-12-10T05:45:00+00:00	I turned my Icelandic friend into a comic book character!! https://ambers.blog/i-turned-my-icelandic-friend-into-a-comic-book-character/
+2026-12-10T11:00:00+00:00	Does a website really need a complicated design? https://childofartemis.bearblog.dev/does-a-website-really-need-a-complicated-design/
+2026-12-10T12:04:02.163962+00:00	A solutIon to the problem? https://itsme.bearblog.dev/a-solution-to-the-problem/
+2026-12-10T12:12:00+00:00	Uma coisa que me irrita https://semdominio.bearblog.dev/uma-coisa-que-me-irrita/
+2026-12-10T12:50:38.763336+00:00	Queen's Domain and wikis are the latest victim of the Slopocalypse https://unprocreate.bearblog.dev/slopocalypse-1/
+2026-12-10T14:51:00+00:00	...a birthday present 42 years in the making. https://coreyblogs.com/a-birthday-present-42-years-in-the-making/
+2026-12-10T17:00:00+00:00	Follow the Fear: Who Pays for "Seattle Is Dying" https://cultnorthwest.com/follow-the-fear/
+2026-12-10T17:28:00+00:00	Against essentialism https://jannouna.dev/against-essentialism/
+2026-12-10T17:34:57.116972+00:00	Square roots https://joelratnasothy.com/square-roots/
+2026-12-10T18:05:00+00:00	Bring back netbooks please. https://jetgirl.art/bring-back-netbooks-please/
