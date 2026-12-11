@@ -3,7 +3,6 @@
 # source = https://www.gamesindustry.biz/feed
 # description = twtxt conversion of https://www.gamesindustry.biz/feed
 
-2026-12-01T10:48:00+00:00	Fenris Creations reduces headcount in Reykjavik, similar plans proposed for London studio https://www.gamesindustry.biz/fenris-creations-reduces-headcount-in-reykjavik-similar-plans-proposed-for-london-studio
 2026-12-01T12:25:30+00:00	Star Wars Eclipse staff reportedly affected by Quantic Dream restructuring https://www.gamesindustry.biz/star-wars-eclipse-staff-reportedly-affected-by-quantic-dream-restructuring
 2026-12-01T15:12:30+00:00	Niko Partners: Asia and MENA player spending forecast to grow 4.5% to $92.8bn in 2026 https://www.gamesindustry.biz/niko-partners-asia-and-mena-player-spending-forecast-to-grow-45-to-928bn-in-2026
 2026-12-01T17:53:20+00:00	"They cut off everyone else's legs instead of dealing with the actual problem" –  The industry reacts to Valve cancelling Steam Next Fest https://www.gamesindustry.biz/they-cut-off-everyone-elses-legs-instead-of-dealing-with-the-actual-problem-the-industry-reacts-to-valve-cancelling-steam-next-fest
@@ -53,3 +52,4 @@
 2026-12-10T14:03:00+00:00	Ampere Analysis: Over 350,000 PS4 owners upgraded to PS5 in two weeks following GTA 6 launch https://www.gamesindustry.biz/ampere-analysis-over-350000-ps4-owners-upgraded-to-ps5-in-two-weeks-following-gta-6-launch
 2026-12-10T15:00:00+00:00	PlayStation using AI tools in development workflow to improve efficiency, "not as a tool to replace people" https://www.gamesindustry.biz/playstation-using-ai-tools-in-development-workflow-to-improve-efficiency-not-as-a-tool-to-replace-people
 2026-12-10T15:12:10+00:00	"We can't pretend that games are just toys any more" – War Fantasy explores the diminishing line between military shooters and real-life war https://www.gamesindustry.biz/we-cant-pretend-that-games-are-just-toys-any-more-war-fantasy-explores-the-diminishing-line-between-military-shooters-and-real-life-war
+2026-12-11T08:44:00+00:00	GTA 6 wins eight of nine nominations at The Game Awards 2026, including GOTY https://www.gamesindustry.biz/gta-6-wins-eight-of-nine-nominations-at-the-game-awards-2026-including-goty
