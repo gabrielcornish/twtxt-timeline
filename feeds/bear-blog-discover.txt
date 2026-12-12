@@ -3,23 +3,23 @@
 # source = https://bearblog.dev/discover/feed/
 # description = twtxt conversion of https://bearblog.dev/discover/feed/
 
-2026-12-08T14:33:09.116047+00:00	...18 questions with Bear Blog creator Herman Martinus! https://coreyblogs.com/18-questions-with-bear-blog-creator-herman-martinus/
-2026-12-08T23:13:00+00:00	CONTENT CONTENT CONTENT https://elmc.at/content/
-2026-12-09T07:51:00+00:00	The bamboo cubicle https://robertbirming.com/bamboo-cubicle/
-2026-12-09T15:04:00+00:00	...how to unf*ck a day in 10 easy steps. [Updated] https://coreyblogs.com/how-to-unfck-a-day-in-10-easy-steps/
 2026-12-09T16:01:00+00:00	UNBEATABLE - 1 Year Later. https://meltingcomet.com/unbeatable-1-year-later/
-2026-12-09T21:27:00+00:00	In Praise of Janky Games https://idraluna-archives.bearblog.dev/in-praise-of-janky-games/
-2026-12-10T05:45:00+00:00	I turned my Icelandic friend into a comic book character!! https://ambers.blog/i-turned-my-icelandic-friend-into-a-comic-book-character/
 2026-12-10T11:00:00+00:00	Does a website really need a complicated design? https://childofartemis.bearblog.dev/does-a-website-really-need-a-complicated-design/
 2026-12-10T12:04:02.163962+00:00	A solutIon to the problem? https://itsme.bearblog.dev/a-solution-to-the-problem/
-2026-12-10T12:50:38.763336+00:00	Queen's Domain and wikis are the latest victim of the Slopocalypse https://unprocreate.bearblog.dev/slopocalypse-1/
 2026-12-10T14:51:00+00:00	...a birthday present 42 years in the making. https://coreyblogs.com/a-birthday-present-42-years-in-the-making/
 2026-12-10T15:36:00+00:00	The false promises of social media https://tsitsiflora.bearblog.dev/the-false-promises-of-social-media/
 2026-12-10T17:28:00+00:00	Against essentialism https://jannouna.dev/against-essentialism/
-2026-12-10T17:34:57.116972+00:00	Square roots https://joelratnasothy.com/square-roots/
 2026-12-10T17:41:00+00:00	1 Year of Bear Blog https://whatwasithinking.bearblog.dev/1-year-of-bear-blog/
 2026-12-10T18:05:00+00:00	Bring back netbooks please. https://jetgirl.art/bring-back-netbooks-please/
 2026-12-10T23:12:27.099904+00:00	Dear Past Workaholic self https://elliesunsettledmind.bearblog.dev/dear-past-workaholic-self/
-2026-12-11T02:49:00+00:00	We are all playing the lotto https://marcg.net/we-are-all-playing-the-lotto/
 2026-12-11T05:20:19+00:00	Every phenomenon in our observable universe is an infinite sink https://suhas.org/infinite-sink/
 2026-12-11T06:01:00+00:00	I get to be selfish with my stories now https://virtualyellow.bearblog.dev/selfish/
+2026-12-11T11:28:39.099204+00:00	A Really Kind Thing More People Should Do https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/
+2026-12-11T13:52:59.730762+00:00	Punch Is Dead https://saigonsam.com/punch-is-dead/
+2026-12-11T14:51:43.244050+00:00	Playfulness is contagious https://robertbirming.com/playfulness-contagious/
+2026-12-11T17:00:00+00:00	An accessible search for your Bear Blog archive https://angrybunnyman.com/an-accessible-search-for-your-bear-blog-archive/
+2026-12-11T19:42:47.445614+00:00	I'm working for the first time in years https://reedybear.bearblog.dev/im-working-for-the-first-time-in-years/
+2026-12-11T23:16:56.922917+00:00	Look Molly Made Some Drawings https://lookwhatmollymade.com/look-molly-made-some-drawings/
+2026-12-11T23:51:00+00:00	折叠的日常：一间厨房的世界 https://shreckoner.bearblog.dev/602/
+2026-12-12T01:29:49.896854+00:00	Dove puntare l'antenna https://calogerobonasia.it/dove-puntare-l-antenna/
+2026-12-12T03:04:00+00:00	楢山まいり https://mnc.bearblog.dev/narayamamairi/
