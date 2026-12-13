@@ -3,13 +3,8 @@
 # source = https://bearblog.dev/discover/feed/
 # description = twtxt conversion of https://bearblog.dev/discover/feed/
 
-2026-12-09T16:01:00+00:00	UNBEATABLE - 1 Year Later. https://meltingcomet.com/unbeatable-1-year-later/
-2026-12-10T12:04:02.163962+00:00	A solutIon to the problem? https://itsme.bearblog.dev/a-solution-to-the-problem/
 2026-12-10T15:36:00+00:00	The false promises of social media https://tsitsiflora.bearblog.dev/the-false-promises-of-social-media/
-2026-12-10T17:28:00+00:00	Against essentialism https://jannouna.dev/against-essentialism/
 2026-12-10T18:05:00+00:00	Bring back netbooks please. https://jetgirl.art/bring-back-netbooks-please/
-2026-12-10T23:12:27.099904+00:00	Dear Past Workaholic self https://elliesunsettledmind.bearblog.dev/dear-past-workaholic-self/
-2026-12-11T06:01:00+00:00	I get to be selfish with my stories now https://virtualyellow.bearblog.dev/selfish/
 2026-12-11T11:28:39.099204+00:00	A Really Kind Thing More People Should Do https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/
 2026-12-11T13:52:59.730762+00:00	Punch Is Dead https://saigonsam.com/punch-is-dead/
 2026-12-11T14:51:43.244050+00:00	Playfulness is contagious https://robertbirming.com/playfulness-contagious/
@@ -18,8 +13,13 @@
 2026-12-11T23:16:56.922917+00:00	Look Molly Made Some Drawings https://lookwhatmollymade.com/look-molly-made-some-drawings/
 2026-12-12T00:35:00+00:00	I Miss Writing Letters https://elliesunsettledmind.bearblog.dev/i-miss-writing-letters/
 2026-12-12T10:52:26.647374+00:00	Marcus Aurelius Never Mentioned 5AM. We've Fixed This Oversight https://thecultofbetter.com/marcus-aurelius-never-mentioned-5am-weve-fixed-this-oversight/
-2026-12-12T14:51:29.398952+00:00	My Week as a Tesco Employee in Scotland https://saigonsam.com/my-week-as-a-tesco-employee-in-scotland/
+2026-12-12T14:51:00+00:00	My Week as a Tesco Employee in Scotland https://saigonsam.com/my-week-as-a-tesco-employee-in-scotland/
 2026-12-12T16:01:27.957734+00:00	Fine, let's try to make a netbook... https://jetgirl.art/fine-lets-try-to-make-a-netbook/
 2026-12-12T17:00:00+00:00	Dead Trees & Loud Guitars: How the Grunge Era Came Out of the Woods https://cultnorthwest.com/dead-trees-loud-guitars/
-2026-12-12T17:39:42.724905+00:00	Obsidian Sync Has No Master Device https://openpluto.com/obsidian-sync-has-no-master-device/
-2026-12-12T18:00:00+00:00	Silent Failures: Debugging GPU Kernels (NVIDIA) in Mojo 🔥 https://kaka.bearblog.dev/gpu-debugging-in-mojo/
+2026-12-12T17:34:00+00:00	I cried while writing this. https://alieniloquy.bearblog.dev/i-cried-while-writing-this/
+2026-12-12T20:28:00+00:00	I Spent $49 to Try and Get Myself to Write More https://katies.blog/i-spent-49-to-try-and-get-myself-to-write-more/
+2026-12-13T01:49:16.316354+00:00	An Unintentional Observer of Internet Trends https://elliesunsettledmind.bearblog.dev/an-unintentional-observer-of-internet-trends/
+2026-12-13T01:49:17.326314+00:00	RE: Drawing a line on AI https://widdershins.verja.net/re-drawing-a-line-on-ai/
+2026-12-13T03:21:23.403372+00:00	Two-Hander https://nburchett.com/two-hander/
+2026-12-13T05:34:43.731081+00:00	<AI Infra Atlas> 学习笔记06 / NETWORK & NCCL https://shreckoner.bearblog.dev/ai-infra-atlas-06-network-nccl/
+2026-12-13T07:04:13.397585+00:00	A quiet farewell https://robertbirming.com/a-quiet-farewell/
