@@ -3,10 +3,6 @@
 # source = https://www.gamesindustry.biz/feed
 # description = twtxt conversion of https://www.gamesindustry.biz/feed
 
-2026-12-02T14:00:00+00:00	Dan Houser's Absurd Ventures developing another AAA game with South Korean developer Smilegate https://www.gamesindustry.biz/dan-housers-absurd-ventures-developing-another-aaa-game-with-south-korean-developer-smilegate
-2026-12-02T14:30:40+00:00	Itch.io launches debut festival for new games and demos following cancellation of Steam Next Fest https://www.gamesindustry.biz/itchio-launches-debut-festival-for-new-games-and-demos-following-cancellation-of-steam-next-fest
-2026-12-02T15:00:00+00:00	"The people that work in the industry are far more valuable than a CEO" – Former Id Software staff explain why their new studio Hidden Horses is employee-owned https://www.gamesindustry.biz/the-people-that-work-in-the-industry-are-far-more-valuable-than-a-ceo-former-id-software-staff-explain-why-their-new-studio-hidden-horses-is-employee-owned
-2026-12-02T15:30:40+00:00	69% of Steam users purchase games off-platform; nearly half are buying fewer full-price titles https://www.gamesindustry.biz/69-of-steam-users-purchase-games-off-platform-nearly-half-are-buying-fewer-full-price-titles
 2026-12-02T16:00:00+00:00	Drop Duchy publisher The Arcade Crew folds into parent Dotemu to "benefit from the large audience Dotemu has grown" https://www.gamesindustry.biz/drop-duchy-publisher-the-arcade-crew-folds-into-parent-dotemu-to-benefit-from-the-large-audience-dotemu-has-grown
 2026-12-02T19:00:00+00:00	Xbox announces raft of dev features including faster approvals, AI-ready workflows and easier distribution to playtesters and reviewers https://www.gamesindustry.biz/xbox-announces-raft-of-dev-features-including-faster-approvals-ai-ready-workflows-and-easier-distribution-to-playtesters-and-reviewers
 2026-12-02T19:00:00+00:00	Microsoft's latest developer update makes changes to Xbox Achievements https://www.gamesindustry.biz/microsofts-latest-developer-update-makes-changes-to-xbox-achievements
@@ -53,3 +49,7 @@
 2026-12-11T14:14:00+00:00	PCGamesN and Pocket Tactics publisher Network N laying off majority of editorial staff https://www.gamesindustry.biz/pcgamesn-and-pocket-tactics-publisher-network-n-laying-off-majority-of-editorial-staff
 2026-12-11T14:44:20+00:00	The Game Awards showcased an industry taking no risks | Opinion https://www.gamesindustry.biz/the-game-awards-showcased-an-industry-taking-no-risks-opinion
 2026-12-11T14:59:40+00:00	Women-Led Games platform launches grant program for women-led and majority-women studios https://www.gamesindustry.biz/women-led-games-platform-launches-grant-program-for-women-led-and-majority-women-studios
+2026-12-14T09:13:50+00:00	EVE Online hit with data breach, users' email addresses, usernames, and character names exposed https://www.gamesindustry.biz/eve-online-hit-with-data-breach-users-email-addresses-usernames-and-character-names-exposed
+2026-12-14T11:38:40+00:00	Esports organisation Fnatic bought out of administration in pre-pack deal backed by previous investors https://www.gamesindustry.biz/esports-team-fnatic-faces-administration-following-declining-revenue-and-increased-borrowing
+2026-12-14T14:59:30+00:00	AI-powered game engine Immens announces "initial investment" and shows first trailer https://www.gamesindustry.biz/ai-powered-game-engine-immens-announces-initial-investment-and-shows-first-trailer
+2026-12-14T15:27:00+00:00	What lessons should the games industry take from GTA 6? | Year in Review https://www.gamesindustry.biz/what-lessons-should-the-games-industry-take-from-gta-6-year-in-review
