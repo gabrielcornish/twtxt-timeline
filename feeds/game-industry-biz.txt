@@ -3,12 +3,6 @@
 # source = https://www.gamesindustry.biz/feed
 # description = twtxt conversion of https://www.gamesindustry.biz/feed
 
-2026-12-02T16:00:00+00:00	Drop Duchy publisher The Arcade Crew folds into parent Dotemu to "benefit from the large audience Dotemu has grown" https://www.gamesindustry.biz/drop-duchy-publisher-the-arcade-crew-folds-into-parent-dotemu-to-benefit-from-the-large-audience-dotemu-has-grown
-2026-12-02T19:00:00+00:00	Xbox announces raft of dev features including faster approvals, AI-ready workflows and easier distribution to playtesters and reviewers https://www.gamesindustry.biz/xbox-announces-raft-of-dev-features-including-faster-approvals-ai-ready-workflows-and-easier-distribution-to-playtesters-and-reviewers
-2026-12-02T19:00:00+00:00	Microsoft's latest developer update makes changes to Xbox Achievements https://www.gamesindustry.biz/microsofts-latest-developer-update-makes-changes-to-xbox-achievements
-2026-12-03T08:46:30+00:00	Twitch appoints Stephen Gillett as CEO following departure of Dan Clancy https://www.gamesindustry.biz/twitch-ceo-dan-clancy-steps-down-wants-time-to-explore-other-ventures
-2026-12-03T10:26:30+00:00	British Esports Federation and Loughborough University form parliamentary group to support UK esports https://www.gamesindustry.biz/british-esports-federation-and-loughborough-university-form-parliamentary-group-to-support-uk-esports
-2026-12-03T11:00:00+00:00	Does AI cloning mean the end of simple games? | Opinion https://www.gamesindustry.biz/does-ai-cloning-mean-the-end-of-simple-games-opinion
 2026-12-03T13:05:30+00:00	Sensor Tower: People playing games other than GTA 6 dropped 38% on PlayStation and 25% on Xbox 11 days following launch https://www.gamesindustry.biz/sensor-tower-people-playing-games-other-than-gta-6-dropped-38-on-playstation-and-25-on-xbox-11-days-following-launch
 2026-12-03T14:58:20+00:00	Dino Patti: "Playdead's lawyers were ruthless bulldogs, and I have a notebook full of lies, exaggerations and attempts to confuse the judge" https://www.gamesindustry.biz/dino-patti-playdeads-lawyers-were-ruthless-bulldogs-and-i-have-a-notebook-full-of-lies-exaggerations-and-attempts-to-confuse-the-judge
 2026-12-03T15:51:40+00:00	The old ways of doing things in the games industry are dying – studio collectives offer an alternative path forward https://www.gamesindustry.biz/the-old-ways-of-doing-things-in-the-games-industry-are-dying-studio-collectives-offer-an-alternative-path-forward
@@ -53,3 +47,9 @@
 2026-12-14T11:38:40+00:00	Esports organisation Fnatic bought out of administration in pre-pack deal backed by previous investors https://www.gamesindustry.biz/esports-team-fnatic-faces-administration-following-declining-revenue-and-increased-borrowing
 2026-12-14T14:59:30+00:00	AI-powered game engine Immens announces "initial investment" and shows first trailer https://www.gamesindustry.biz/ai-powered-game-engine-immens-announces-initial-investment-and-shows-first-trailer
 2026-12-14T15:27:00+00:00	What lessons should the games industry take from GTA 6? | Year in Review https://www.gamesindustry.biz/what-lessons-should-the-games-industry-take-from-gta-6-year-in-review
+2026-12-14T16:26:50+00:00	Coin Master developer Moon Active reportedly cutting 200 jobs despite record revenue year https://www.gamesindustry.biz/coin-master-developer-moon-active-reportedly-cutting-200-jobs-despite-record-revenue-year
+2026-12-14T17:00:00+00:00	New games showcase Discovery Games Week to take place in February 2027 https://www.gamesindustry.biz/new-games-showcase-discovery-games-week-to-take-place-in-february-2027
+2026-12-14T18:13:10+00:00	Nintendo to crack down on misleading and low-quality eShop games from January https://www.gamesindustry.biz/nintendo-to-crack-down-on-misleading-and-low-quality-eshop-games-from-january
+2026-12-15T08:46:40+00:00	Roblox implements pre-roll ads in free-to-play games for small number of mobile users https://www.gamesindustry.biz/roblox-implements-pre-roll-ads-in-free-to-play-games-for-small-number-of-mobile-users
+2026-12-15T10:52:20+00:00	Power Rangers: Battle for the Grid and ChronoBlade studio nWay announces closure https://www.gamesindustry.biz/power-rangers-battle-for-the-grid-and-chronoblade-studio-nway-announces-closure
+2026-12-15T12:02:10+00:00	Games are worth fighting for. Let's figure out the path forward | Year in Review https://www.gamesindustry.biz/games-are-worth-fighting-for-lets-figure-out-the-path-forward-year-in-review
