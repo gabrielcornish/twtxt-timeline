@@ -3,23 +3,23 @@
 # source = https://bearblog.dev/discover/feed/
 # description = twtxt conversion of https://bearblog.dev/discover/feed/
 
-2026-12-13T07:04:13.397585+00:00	A quiet farewell https://robertbirming.com/a-quiet-farewell/
-2026-12-13T17:12:57.473314+00:00	Happily waiting for the benefits of AI. Cause I'm sure not seeing them today. https://lance.bearblog.dev/happily-waiting-for-the-benefits-of-ai-cause-im-sure-not-seeing-them-today/
 2026-12-13T21:53:00+00:00	re: software is not a moral contract https://blog.avas.space/software-moral-contract-reply/
-2026-12-14T08:46:00+00:00	My cat is suspiciously good at user research https://contentcontext.bearblog.dev/my-cat-is-suspiciously-good-at-user-research/
 2026-12-14T14:10:34.664322+00:00	I'm Stupid and Lazy https://saigonsam.com/im-stupid-and-lazy/
 2026-12-14T15:00:00+00:00	wtf, html? https://lwaller.ca/wtf-html/
-2026-12-14T15:49:21.333039+00:00	Overthinking About Overthinking https://conniesue.me/overthinking-about-overthinking/
 2026-12-14T20:56:43.669919+00:00	Bear’s compass is great https://m1es.net/bears-compass-is-great/
-2026-12-14T22:07:22.721537+00:00	BREAKING: US Energy Department, NASA, Oak Ridge national nuclear & supercomputer lab, and 80 other US government agencies hit by AI cyberattack through Microsoft, per Reuters. https://plxadv.bearblog.dev/breaking-us-energy-department-nasa-oak-ridge-national-nuclear-supercomputer-lab-and-80-other-us-government-agencies-hit-by-ai-cyberattack-through-microsoft-per-reuters/
 2026-12-15T03:07:34.180546+00:00	Netbook V1: Planning Stage https://jetgirl.art/netbook-v1-planning-stage/
 2026-12-15T05:39:00+00:00	being asked to review ai-generated text and what it does to me https://midnight.bearblog.dev/being-asked-to-review-ai-generated-text-andwhat-it-does-to-me/
 2026-12-15T06:42:40.847858+00:00	What happens when the greats are all gone? https://lunarose.bearblog.dev/when-the-greats-are-all-gone/
 2026-12-15T07:47:00+00:00	Moviebuff dot social https://blog.lauramichet.com/moviebuff-dot-social/
+2026-12-15T09:06:02.324894+00:00	When Does Life Actually Get Good? https://xoxoebv.bearblog.dev/when-does-life-actually-get-good/
 2026-12-15T13:55:00+00:00	The Jolla Phone User Experience https://theprivacydad.com/the-jolla-phone-user-experience/
-2026-12-15T14:40:00+00:00	...a question for the void: who's your backup hard drive? [Updated] https://coreyblogs.com/a-question-for-the-void-whos-your-backup-hard-drive/
+2026-12-15T14:40:00+00:00	...a question for the void: who's your backup hard drive? https://coreyblogs.com/a-question-for-the-void-whos-your-backup-hard-drive/
 2026-12-15T14:40:13.573845+00:00	Re: When does life actually get good? https://robertbirming.com/re-when-does-life-actually-get-good/
 2026-12-15T18:13:07.997482+00:00	Membangun Kehidupan yang Saya Inginkan https://alang-alang.bearblog.dev/membangun-kehidupan-yang-saya-inginkan/
 2026-12-15T19:41:42.504184+00:00	I guess now's a good time as any to learn my cat has an irrational fear of dragons https://blog.curiousquail.com/i-guess-nows-a-good-time-as-any-to-learn-my-cat-has-an-irrational-fear-of-dragons/
 2026-12-16T03:46:00+00:00	游记|散漫P人单挑熊野古道【2】 https://goldfish.bearblog.dev/destination-002/
 2026-12-16T05:49:14.068009+00:00	2026 Retrospective https://unturnedhovel.bearblog.dev/2026-retrospective/
+2026-12-16T07:58:00+00:00	Some more GTA thoughts https://blog.lauramichet.com/some-more-gta-thoughts/
+2026-12-16T11:48:23.695320+00:00	Till Debt Do Us Part https://abloggymess.com/till-debt-do-us-part/
+2026-12-16T14:25:35.995436+00:00	...a eulogy for his first MacBook. https://coreyblogs.com/a-eulogy-for-his-first-macbook/
+2026-12-16T17:23:00+00:00	word by bird https://patientspider.org/word-by-bird/
