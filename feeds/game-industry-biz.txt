@@ -3,9 +3,6 @@
 # source = https://www.gamesindustry.biz/feed
 # description = twtxt conversion of https://www.gamesindustry.biz/feed
 
-2026-12-07T09:28:20+00:00	Rockstar donates "unique body" of GTA 6 development archive to National Library of France https://www.gamesindustry.biz/rockstar-donates-unique-body-of-gta-6-development-documents-to-national-library-of-france
-2026-12-07T12:26:00+00:00	Epic says Drake's Fortnite concert attracted over 19m concurrent users, becoming largest event in game's history https://www.gamesindustry.biz/epic-says-drakes-fortnite-concert-attracted-over-19m-concurrent-users-becoming-largest-event-in-games-history
-2026-12-07T15:04:50+00:00	More than 200 game studios have closed in the past four years, with 89% in North America and Europe https://www.gamesindustry.biz/more-than-200-studios-have-closed-in-the-past-four-years-with-89-in-north-america-and-europe
 2026-12-07T17:20:50+00:00	"The games that had delays of a year usually got worse" – industry veterans Bing Gordon and Danny Bilson on GTA 6, Saints Row, and the eternal value of game design https://www.gamesindustry.biz/the-games-that-had-delays-of-a-year-usually-got-worse-industry-veterans-bing-gordon-and-danny-bilson-on-gta-6-saints-row-and-the-eternal-value-of-game-design
 2026-12-07T17:52:20+00:00	UK Parliament launches inquiry into the state of the games industry https://www.gamesindustry.biz/uk-government-launches-enquiry-into-the-state-of-the-games-industry
 2026-12-08T09:09:00+00:00	Former Blizzard CCO announces closure of Bonfire Studios as developer runs out of money https://www.gamesindustry.biz/former-blizzard-cco-announces-closure-of-bonfire-studios-as-developer-runs-out-of-money
@@ -51,5 +48,8 @@
 2026-12-16T16:05:00+00:00	Electronic Arts to become part of Savvy Entertainment https://www.gamesindustry.biz/electronic-arts-to-become-part-of-savvy-entertainment
 2026-12-16T17:17:00+00:00	Saros star Rahul Kohli says harassment of minorities and women may stop him taking more game roles https://www.gamesindustry.biz/saros-star-rahul-kohli-says-harassment-of-minorities-and-women-may-stop-him-taking-more-game-roles
 2026-12-16T17:37:10+00:00	More than 160 Blackbird Interactive workers unionize with CWA Canada https://www.gamesindustry.biz/more-than-160-blackbird-interactive-workers-unionize-with-cwa-canada
-2026-12-16T19:28:00+00:00	Epic Games CCO says Grand Theft Auto 6's features are not "out of reach of AI" https://www.gamesindustry.biz/epic-games-cco-says-grand-theft-auto-6s-features-are-not-out-of-reach-of-ai
+2026-12-16T19:28:00+00:00	Epic Games COO says Grand Theft Auto 6's features are not "out of reach of AI" https://www.gamesindustry.biz/epic-games-cco-says-grand-theft-auto-6s-features-are-not-out-of-reach-of-ai
 2026-12-16T20:48:20+00:00	EU state aid rules now cover games, letting member states fund studios without Commission sign-off https://www.gamesindustry.biz/eu-state-aid-rules-now-cover-games-letting-member-states-fund-studios-without-commission-sign-off
+2026-12-17T09:41:30+00:00	Halo Studios head Pierre Hintze departs, exec producer Damon Conn and director of operations Angela Hession appointed as co-heads https://www.gamesindustry.biz/pierre-hintze-exits-halo-studios-exec-producer-damon-conn-and-director-of-operations-angela-hession-appointed-as-co-heads
+2026-12-17T11:21:50+00:00	GameMaker announces layoffs to provide a "more sustainable future" for its cross-platform engine https://www.gamesindustry.biz/gamemaker-announces-layoffs-to-provide-a-more-sustainable-future-for-its-cross-platform-engine
+2026-12-17T11:54:00+00:00	The 11 biggest games industry stories of 2026 | Year in Review https://www.gamesindustry.biz/the-11-biggest-games-industry-stories-of-2026-year-in-review
