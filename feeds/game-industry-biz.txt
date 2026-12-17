@@ -3,9 +3,6 @@
 # source = https://www.gamesindustry.biz/feed
 # description = twtxt conversion of https://www.gamesindustry.biz/feed
 
-2026-12-07T17:20:50+00:00	"The games that had delays of a year usually got worse" – industry veterans Bing Gordon and Danny Bilson on GTA 6, Saints Row, and the eternal value of game design https://www.gamesindustry.biz/the-games-that-had-delays-of-a-year-usually-got-worse-industry-veterans-bing-gordon-and-danny-bilson-on-gta-6-saints-row-and-the-eternal-value-of-game-design
-2026-12-07T17:52:20+00:00	UK Parliament launches inquiry into the state of the games industry https://www.gamesindustry.biz/uk-government-launches-enquiry-into-the-state-of-the-games-industry
-2026-12-08T09:09:00+00:00	Former Blizzard CCO announces closure of Bonfire Studios as developer runs out of money https://www.gamesindustry.biz/former-blizzard-cco-announces-closure-of-bonfire-studios-as-developer-runs-out-of-money
 2026-12-08T11:26:30+00:00	Square Enix Collective returns to "work with content originating beyond Japan" https://www.gamesindustry.biz/square-enix-collective-returns-to-work-with-content-originating-beyond-japan
 2026-12-08T12:55:50+00:00	UK social media ban excludes gaming, but bars YouTube, Twitch and Discord for under-16s https://www.gamesindustry.biz/uk-social-media-ban-excludes-gaming-but-bars-youtube-twitch-and-discord-for-under-16s
 2026-12-08T15:00:20+00:00	IGN Entertainment launches indie showcase event in February, to run across IGN, Eurogamer and Rock Paper Shotgun https://www.gamesindustry.biz/ign-entertainment-launches-indie-showcase-event-in-february-to-run-across-ign-eurogamer-and-rock-paper-shotgun
@@ -53,3 +50,6 @@
 2026-12-17T09:41:30+00:00	Halo Studios head Pierre Hintze departs, exec producer Damon Conn and director of operations Angela Hession appointed as co-heads https://www.gamesindustry.biz/pierre-hintze-exits-halo-studios-exec-producer-damon-conn-and-director-of-operations-angela-hession-appointed-as-co-heads
 2026-12-17T11:21:50+00:00	GameMaker announces layoffs to provide a "more sustainable future" for its cross-platform engine https://www.gamesindustry.biz/gamemaker-announces-layoffs-to-provide-a-more-sustainable-future-for-its-cross-platform-engine
 2026-12-17T11:54:00+00:00	The 11 biggest games industry stories of 2026 | Year in Review https://www.gamesindustry.biz/the-11-biggest-games-industry-stories-of-2026-year-in-review
+2026-12-17T14:00:00+00:00	GTA 6 and Ocarina of Time boost US video game spending 31% to $7.14bn in November 2026 https://www.gamesindustry.biz/gta-6-and-ocarina-of-time-boost-us-video-game-spending-31-to-714bn-in-november-2026
+2026-12-17T15:02:00+00:00	GTA 6 tops Newzoo's November console revenue and MAU charts after 12 days on sale https://www.gamesindustry.biz/gta-6-tops-newzoos-november-console-revenue-and-mau-charts-after-12-days-on-sale
+2026-12-17T17:51:10+00:00	GTA 6 stole the most players from Minecraft https://www.gamesindustry.biz/gta-6-stole-the-most-players-from-minecraft
