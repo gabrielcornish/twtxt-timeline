@@ -3,8 +3,6 @@
 # source = https://www.gamesindustry.biz/feed
 # description = twtxt conversion of https://www.gamesindustry.biz/feed
 
-2026-12-04T17:05:00+00:00	"They're making entertainment in a factory, not a studio" – veteran execs Bing Gordon and Danny Bilson on AI tools, education, and the benefits of the Hollywood model https://www.gamesindustry.biz/theyre-making-entertainment-in-a-factory-not-a-studio-veteran-execs-bing-gordon-and-danny-bilson-on-ai-tools-education-and-the-benefits-of-the-hollywood-model
-2026-12-07T09:00:00+00:00	UK Employment Rights Act 2025: Unfair dismissal reform is almost here – and it will change how games companies hire, manage, and part ways with staff https://www.gamesindustry.biz/uk-employment-rights-act-2025-unfair-dismissal-reform-is-almost-here-and-it-will-change-how-games-companies-hire-manage-and-part-ways-with-staff
 2026-12-07T09:28:20+00:00	Rockstar donates "unique body" of GTA 6 development archive to National Library of France https://www.gamesindustry.biz/rockstar-donates-unique-body-of-gta-6-development-documents-to-national-library-of-france
 2026-12-07T12:26:00+00:00	Epic says Drake's Fortnite concert attracted over 19m concurrent users, becoming largest event in game's history https://www.gamesindustry.biz/epic-says-drakes-fortnite-concert-attracted-over-19m-concurrent-users-becoming-largest-event-in-games-history
 2026-12-07T15:04:50+00:00	More than 200 game studios have closed in the past four years, with 89% in North America and Europe https://www.gamesindustry.biz/more-than-200-studios-have-closed-in-the-past-four-years-with-89-in-north-america-and-europe
@@ -53,3 +51,5 @@
 2026-12-16T16:05:00+00:00	Electronic Arts to become part of Savvy Entertainment https://www.gamesindustry.biz/electronic-arts-to-become-part-of-savvy-entertainment
 2026-12-16T17:17:00+00:00	Saros star Rahul Kohli says harassment of minorities and women may stop him taking more game roles https://www.gamesindustry.biz/saros-star-rahul-kohli-says-harassment-of-minorities-and-women-may-stop-him-taking-more-game-roles
 2026-12-16T17:37:10+00:00	More than 160 Blackbird Interactive workers unionize with CWA Canada https://www.gamesindustry.biz/more-than-160-blackbird-interactive-workers-unionize-with-cwa-canada
+2026-12-16T19:28:00+00:00	Epic Games CCO says Grand Theft Auto 6's features are not "out of reach of AI" https://www.gamesindustry.biz/epic-games-cco-says-grand-theft-auto-6s-features-are-not-out-of-reach-of-ai
+2026-12-16T20:48:20+00:00	EU state aid rules now cover games, letting member states fund studios without Commission sign-off https://www.gamesindustry.biz/eu-state-aid-rules-now-cover-games-letting-member-states-fund-studios-without-commission-sign-off
