@@ -3,23 +3,23 @@
 # source = https://bearblog.dev/discover/feed/
 # description = twtxt conversion of https://bearblog.dev/discover/feed/
 
-2026-12-14T20:56:43.669919+00:00	Bear’s compass is great https://m1es.net/bears-compass-is-great/
-2026-12-15T03:07:34.180546+00:00	Netbook V1: Planning Stage https://jetgirl.art/netbook-v1-planning-stage/
 2026-12-15T14:40:13.573845+00:00	Re: When does life actually get good? https://robertbirming.com/re-when-does-life-actually-get-good/
-2026-12-16T05:49:14.068009+00:00	2026 Retrospective https://unturnedhovel.bearblog.dev/2026-retrospective/
-2026-12-16T11:48:23.695320+00:00	Till Debt Do Us Part https://abloggymess.com/till-debt-do-us-part/
 2026-12-16T17:02:00+00:00	I want to read it, but it doesn't exist yet https://explicatingelle.bearblog.dev/i-want-to-read-it-but-it-doesnt-exist-yet/
 2026-12-16T21:37:00+00:00	Maslow's Hierarchy of Blog https://blogbysophiamarie.bearblog.dev/maslows-hierarchy-of-blog/
 2026-12-16T23:13:00+00:00	reading stuff online is getting confusing https://ninetimes.bearblog.dev/reading-stuff-online-is-getting-confusing/
 2026-12-17T00:34:00+00:00	we should have gatekept bullet journaling better https://littlehouse.bearblog.dev/we-should-have-gatekept-bullet-journaling-better/
-2026-12-17T00:40:00+00:00	Campaign(s) 2026 - End of the Year Post https://againstthecultofthecommodity.bearblog.dev/campaigns-2026-end-of-the-year-post/
 2026-12-17T09:19:24.696526+00:00	drawing the line https://blog.avas.space/drawing-the-line/
 2026-12-17T10:29:09.854285+00:00	opinion fatigue https://mychair.bearblog.dev/opinion-fatigue/
 2026-12-17T10:54:42.108669+00:00	Practice Polemics Products https://elmc.at/practice-polemics-products/
 2026-12-17T14:03:00+00:00	Long Live Anna's Archive https://murugappan.com/long-live-annas-archive/
 2026-12-17T14:30:04.439513+00:00	Observing the observers https://robertbirming.com/observing-observers/
+2026-12-17T14:37:00+00:00	...about Cookie Run! https://coreyblogs.com/about-cookie-run/
 2026-12-17T16:00:00+00:00	漫咖啡 https://www.javis.me/aman/
 2026-12-17T16:44:00+00:00	The Gift of Giving a Shit https://abloggymess.com/the-gift-of-giving-a-shit/
 2026-12-17T18:24:30.633002+00:00	One Year with Bear https://onlinegoddess.net/2026/12/one-year-with-bear/
 2026-12-17T18:49:00+00:00	"don't die wondering" https://littlehouse.bearblog.dev/dont-die-wondering/
+2026-12-17T20:27:00+00:00	I Was Not Ready for the "Internet Friends" XKCD https://blog.curiousquail.com/i-was-not-ready-for-the-internet-friends-xkcd/
 2026-12-17T23:27:14.805919+00:00	I Don't Gift Toys https://elliesunsettledmind.bearblog.dev/i-dont-gift-toys/
+2026-12-18T04:41:00+00:00	Gave the Netbook a name... https://jetgirl.art/gave-the-netbook-a-name/
+2026-12-18T04:46:03.780286+00:00	Creating an AI Opponent with CSS https://blog.triplelog.com/a-game-ai-written-in-z-index/
+2026-12-18T07:30:00+00:00	There is so much toilet related content in GTA 6 https://blog.lauramichet.com/there-is-so-much-toilet-related-content-in-gta-6/
