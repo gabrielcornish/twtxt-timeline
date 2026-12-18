@@ -13,13 +13,13 @@
 2026-12-17T10:54:42.108669+00:00	Practice Polemics Products https://elmc.at/practice-polemics-products/
 2026-12-17T14:03:00+00:00	Long Live Anna's Archive https://murugappan.com/long-live-annas-archive/
 2026-12-17T14:30:04.439513+00:00	Observing the observers https://robertbirming.com/observing-observers/
-2026-12-17T14:37:00+00:00	...about Cookie Run! https://coreyblogs.com/about-cookie-run/
-2026-12-17T16:00:00+00:00	漫咖啡 https://www.javis.me/aman/
 2026-12-17T16:44:00+00:00	The Gift of Giving a Shit https://abloggymess.com/the-gift-of-giving-a-shit/
 2026-12-17T18:24:30.633002+00:00	One Year with Bear https://onlinegoddess.net/2026/12/one-year-with-bear/
 2026-12-17T18:49:00+00:00	"don't die wondering" https://littlehouse.bearblog.dev/dont-die-wondering/
 2026-12-17T20:27:00+00:00	I Was Not Ready for the "Internet Friends" XKCD https://blog.curiousquail.com/i-was-not-ready-for-the-internet-friends-xkcd/
 2026-12-17T23:27:14.805919+00:00	I Don't Gift Toys https://elliesunsettledmind.bearblog.dev/i-dont-gift-toys/
 2026-12-18T04:41:00+00:00	Gave the Netbook a name... https://jetgirl.art/gave-the-netbook-a-name/
-2026-12-18T04:46:03.780286+00:00	Creating an AI Opponent with CSS https://blog.triplelog.com/a-game-ai-written-in-z-index/
+2026-12-18T04:46:00+00:00	Creating an AI Opponent with CSS https://blog.triplelog.com/a-game-ai-written-in-z-index/
 2026-12-18T07:30:00+00:00	There is so much toilet related content in GTA 6 https://blog.lauramichet.com/there-is-so-much-toilet-related-content-in-gta-6/
+2026-12-18T09:55:50.739108+00:00	The Dungeon Game: Weekends at Stonehell - A Campaign Retrospective https://gorgonbones.bearblog.dev/the-dungeon-game-campaign-retrospective/
+2026-12-18T15:15:11.319941+00:00	anthropic's conjectures & complicated feelings https://blog.avas.space/conjectures-chronic-illness/

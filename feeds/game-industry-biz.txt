@@ -3,10 +3,6 @@
 # source = https://www.gamesindustry.biz/feed
 # description = twtxt conversion of https://www.gamesindustry.biz/feed
 
-2026-12-08T12:55:50+00:00	UK social media ban excludes gaming, but bars YouTube, Twitch and Discord for under-16s https://www.gamesindustry.biz/uk-social-media-ban-excludes-gaming-but-bars-youtube-twitch-and-discord-for-under-16s
-2026-12-08T15:00:20+00:00	IGN Entertainment launches indie showcase event in February, to run across IGN, Eurogamer and Rock Paper Shotgun https://www.gamesindustry.biz/ign-entertainment-launches-indie-showcase-event-in-february-to-run-across-ign-eurogamer-and-rock-paper-shotgun
-2026-12-08T17:22:10+00:00	BAFTA Game Awards longlist includes Horses, Mixtape, Big Walk and Galactic Racer alongside GTA 6 and Ocarina of Time https://www.gamesindustry.biz/bafta-game-awards-longlist-includes-horses-mixtape-big-walk-and-galactic-racer-alongside-gta-6-and-ocarina-of-time
-2026-12-09T08:19:50+00:00	South of Midnight to be adapted for TV by the Obama's media company Higher Ground Productions https://www.gamesindustry.biz/south-of-midnight-to-be-adapted-for-tv-by-the-obamas-media-company-higher-ground-productions
 2026-12-09T09:59:40+00:00	CDPR developing internal AI tools for efficiency, "everything the player sees and experiences is created by people for people" https://www.gamesindustry.biz/cdpr-developing-internal-ai-tools-for-efficiency-everything-the-player-sees-and-experiences-is-created-by-people-for-people
 2026-12-09T10:57:30+00:00	"The market hasn't disappeared; it's become more selective" – the signs of hope in games recruitment https://www.gamesindustry.biz/the-market-hasnt-disappeared-its-become-more-selective-the-signs-of-hope-in-games-recruitment-1
 2026-12-09T12:09:20+00:00	Paradox explains how AI is used in development workflows following Crusader Kings 3 DLC backlash https://www.gamesindustry.biz/paradox-explains-how-ai-is-used-in-development-workflows-following-crusader-kings-3-dlc-backlash
@@ -53,3 +49,7 @@
 2026-12-17T15:02:00+00:00	GTA 6 tops Newzoo's November console revenue and MAU charts after 12 days on sale https://www.gamesindustry.biz/gta-6-tops-newzoos-november-console-revenue-and-mau-charts-after-12-days-on-sale
 2026-12-17T17:51:10+00:00	GTA 6 stole the most players from Minecraft https://www.gamesindustry.biz/gta-6-stole-the-most-players-from-minecraft
 2026-12-18T09:22:40+00:00	The Game Awards 2026 attracts 205m global livestreams, up 20% from last year's figures https://www.gamesindustry.biz/the-game-awards-2026-attracts-205-million-global-livestreams-up-20-from-last-years-figures
+2026-12-18T11:22:30+00:00	Paradox Interactive reportedly makes generative AI "a company direction, not a personal choice" with new policy mandating its use https://www.gamesindustry.biz/paradox-interactive-reportedly-makes-generative-ai-a-company-direction-not-a-personal-choice-with-new-policy-mandating-its-use
+2026-12-18T13:34:20+00:00	GTA 6 still accounts for 55% of players' gaming time three weeks after launch, according to new data https://www.gamesindustry.biz/gta-6-still-accounts-for-55-of-players-gaming-time-three-weeks-after-launch-according-to-new-data
+2026-12-18T13:46:40+00:00	2026 drew the battle lines for the industry's next decade | Year in Review https://www.gamesindustry.biz/2026-drew-the-battle-lines-for-the-industrys-next-decade-year-in-review
+2026-12-18T15:12:30+00:00	GTA 6 helps boost UK retail sales index by 0.3% in November, ONS reports https://www.gamesindustry.biz/gta-6-helps-boost-uk-retail-sales-index-by-03-in-november-ons-reports
