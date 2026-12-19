@@ -12,7 +12,6 @@
 2026-12-17T18:49:00+00:00	"don't die wondering" https://littlehouse.bearblog.dev/dont-die-wondering/
 2026-12-17T23:27:14.805919+00:00	I Don't Gift Toys https://elliesunsettledmind.bearblog.dev/i-dont-gift-toys/
 2026-12-18T04:41:00+00:00	Gave the Netbook a name... https://jetgirl.art/gave-the-netbook-a-name/
-2026-12-18T07:30:00+00:00	There is so much toilet related content in GTA 6 https://blog.lauramichet.com/there-is-so-much-toilet-related-content-in-gta-6/
 2026-12-18T09:55:50.739108+00:00	The Dungeon Game: Weekends at Stonehell - A Campaign Retrospective https://gorgonbones.bearblog.dev/the-dungeon-game-campaign-retrospective/
 2026-12-18T11:53:00+00:00	When the World Goes Beige https://secretsofmeowgic.bearblog.dev/when-the-world-goes-beige/
 2026-12-18T15:15:11.319941+00:00	anthropic's conjectures & complicated feelings https://blog.avas.space/conjectures-chronic-illness/
@@ -23,3 +22,4 @@
 2026-12-18T21:06:34.859009+00:00	I Witnessed the Industrial Revolution From My Toilet https://thecynicalnerd.bearblog.dev/i-witnessed-the-industrial-revolution-from-my-toilet/
 2026-12-19T01:59:23.440687+00:00	Digital Pen pals https://elliesunsettledmind.bearblog.dev/digital-pen-pals/
 2026-12-19T04:55:29.611705+00:00	Turnstile Guidance: Steering the Arrow of Time in Video Diffusion Models https://ighoshsubho.bearblog.dev/turnstile-guidance-steering-the-arrow-of-time-in-video-diffusion-models/
+2026-12-19T07:40:14.486253+00:00	Osteoporosis of the mind https://blog.happyfellow.dev/osteoporosis-of-the-mind/
