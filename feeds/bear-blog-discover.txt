@@ -5,21 +5,21 @@
 
 2026-12-16T23:13:00+00:00	reading stuff online is getting confusing https://ninetimes.bearblog.dev/reading-stuff-online-is-getting-confusing/
 2026-12-17T00:34:00+00:00	we should have gatekept bullet journaling better https://littlehouse.bearblog.dev/we-should-have-gatekept-bullet-journaling-better/
-2026-12-17T09:19:24.696526+00:00	drawing the line https://blog.avas.space/drawing-the-line/
-2026-12-17T10:29:09.854285+00:00	opinion fatigue https://mychair.bearblog.dev/opinion-fatigue/
 2026-12-17T10:54:42.108669+00:00	Practice Polemics Products https://elmc.at/practice-polemics-products/
 2026-12-17T14:03:00+00:00	Long Live Anna's Archive https://murugappan.com/long-live-annas-archive/
 2026-12-17T14:30:04.439513+00:00	Observing the observers https://robertbirming.com/observing-observers/
 2026-12-17T16:44:00+00:00	The Gift of Giving a Shit https://abloggymess.com/the-gift-of-giving-a-shit/
-2026-12-17T18:24:30.633002+00:00	One Year with Bear https://onlinegoddess.net/2026/12/one-year-with-bear/
 2026-12-17T18:49:00+00:00	"don't die wondering" https://littlehouse.bearblog.dev/dont-die-wondering/
-2026-12-17T20:27:00+00:00	I Was Not Ready for the "Internet Friends" XKCD https://blog.curiousquail.com/i-was-not-ready-for-the-internet-friends-xkcd/
 2026-12-17T23:27:14.805919+00:00	I Don't Gift Toys https://elliesunsettledmind.bearblog.dev/i-dont-gift-toys/
 2026-12-18T04:41:00+00:00	Gave the Netbook a name... https://jetgirl.art/gave-the-netbook-a-name/
 2026-12-18T07:30:00+00:00	There is so much toilet related content in GTA 6 https://blog.lauramichet.com/there-is-so-much-toilet-related-content-in-gta-6/
 2026-12-18T09:55:50.739108+00:00	The Dungeon Game: Weekends at Stonehell - A Campaign Retrospective https://gorgonbones.bearblog.dev/the-dungeon-game-campaign-retrospective/
-2026-12-18T12:21:05.995399+00:00	AntI evil https://itsme.bearblog.dev/anti-evil/
+2026-12-18T11:53:00+00:00	When the World Goes Beige https://secretsofmeowgic.bearblog.dev/when-the-world-goes-beige/
 2026-12-18T15:15:11.319941+00:00	anthropic's conjectures & complicated feelings https://blog.avas.space/conjectures-chronic-illness/
+2026-12-18T15:55:00+00:00	Knowember 2026 in numbers https://robertbirming.com/knowember-2026-numbers/
 2026-12-18T18:41:00.375507+00:00	The wastefulness of tech https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/
 2026-12-18T19:38:17.330453+00:00	Aging Is a Cosmic Humiliation Ritual https://saigonsam.com/aging-is-a-cosmic-humiliation-ritual/
+2026-12-18T19:41:31.563203+00:00	Knowledge is free, as long as you pay for it https://reynaert.me/knowledge-is-free-as-long-as-you-pay-for-it/
 2026-12-18T21:06:34.859009+00:00	I Witnessed the Industrial Revolution From My Toilet https://thecynicalnerd.bearblog.dev/i-witnessed-the-industrial-revolution-from-my-toilet/
+2026-12-19T01:59:23.440687+00:00	Digital Pen pals https://elliesunsettledmind.bearblog.dev/digital-pen-pals/
+2026-12-19T04:55:29.611705+00:00	Turnstile Guidance: Steering the Arrow of Time in Video Diffusion Models https://ighoshsubho.bearblog.dev/turnstile-guidance-steering-the-arrow-of-time-in-video-diffusion-models/
