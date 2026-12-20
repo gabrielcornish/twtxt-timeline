@@ -9,7 +9,6 @@
 2026-12-17T16:44:00+00:00	The Gift of Giving a Shit https://abloggymess.com/the-gift-of-giving-a-shit/
 2026-12-17T23:27:14.805919+00:00	I Don't Gift Toys https://elliesunsettledmind.bearblog.dev/i-dont-gift-toys/
 2026-12-18T04:41:00+00:00	Gave the Netbook a name... https://jetgirl.art/gave-the-netbook-a-name/
-2026-12-18T09:55:50.739108+00:00	The Dungeon Game: Weekends at Stonehell - A Campaign Retrospective https://gorgonbones.bearblog.dev/the-dungeon-game-campaign-retrospective/
 2026-12-18T11:53:00+00:00	When the World Goes Beige https://secretsofmeowgic.bearblog.dev/when-the-world-goes-beige/
 2026-12-18T15:15:11.319941+00:00	anthropic's conjectures & complicated feelings https://blog.avas.space/conjectures-chronic-illness/
 2026-12-18T15:55:00+00:00	Knowember 2026 in numbers https://robertbirming.com/knowember-2026-numbers/
@@ -23,3 +22,4 @@
 2026-12-19T16:20:00+00:00	Solitary Confinement with 2½ Baths https://abloggymess.com/solitary-confinement-with-212-baths/
 2026-12-19T18:39:00+00:00	Two sapphic weekends in Paris, one year apart https://goyavoyage.bearblog.dev/two-sapphic-weekends-in-paris-one-year-apart/
 2026-12-19T19:37:00+00:00	Flint Presents: Top 15 of 2026 https://ramblingfox.bearblog.dev/top-15-albums-of-2026/
+2026-12-19T20:29:00+00:00	Crow's 2026 in Elfgames https://grendels-stepdad.bearblog.dev/crows-2026-in-elfgames/
