@@ -4,7 +4,6 @@
 # description = twtxt conversion of https://bearblog.dev/discover/feed/
 
 2026-12-17T14:03:00+00:00	Long Live Anna's Archive https://murugappan.com/long-live-annas-archive/
-2026-12-17T23:27:14.805919+00:00	I Don't Gift Toys https://elliesunsettledmind.bearblog.dev/i-dont-gift-toys/
 2026-12-18T18:41:00.375507+00:00	The wastefulness of tech https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/
 2026-12-18T19:41:31.563203+00:00	Knowledge is free, as long as you pay for it https://reynaert.me/knowledge-is-free-as-long-as-you-pay-for-it/
 2026-12-18T21:06:34.859009+00:00	I Witnessed the Industrial Revolution From My Toilet https://thecynicalnerd.bearblog.dev/i-witnessed-the-industrial-revolution-from-my-toilet/
@@ -23,3 +22,4 @@
 2026-12-20T15:19:05.895808+00:00	the internet was somewhere you went https://jonathansimmons.ca/the-internet-was-somewhere-you-went/
 2026-12-20T15:24:00+00:00	TL;DR https://robertbirming.com/tldr/
 2026-12-20T15:54:10.876089+00:00	The Elephant in My Room https://saigonsam.com/the-elephant-in-my-room/
+2026-12-20T16:37:00+00:00	...a San Francisco sunset swap! https://coreyblogs.com/a-san-francisco-sunset-swap/
