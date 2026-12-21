@@ -3,10 +3,6 @@
 # source = https://www.gamesindustry.biz/feed
 # description = twtxt conversion of https://www.gamesindustry.biz/feed
 
-2026-12-09T10:57:30+00:00	"The market hasn't disappeared; it's become more selective" – the signs of hope in games recruitment https://www.gamesindustry.biz/the-market-hasnt-disappeared-its-become-more-selective-the-signs-of-hope-in-games-recruitment-1
-2026-12-09T12:09:20+00:00	Paradox explains how AI is used in development workflows following Crusader Kings 3 DLC backlash https://www.gamesindustry.biz/paradox-explains-how-ai-is-used-in-development-workflows-following-crusader-kings-3-dlc-backlash
-2026-12-09T13:47:10+00:00	From games YouTuber to game dev studio: How Fateless built a community first, then made a game for them https://www.gamesindustry.biz/from-games-youtuber-to-game-dev-studio-how-fateless-built-a-community-first-then-made-a-game-for-them
-2026-12-09T14:20:20+00:00	Sony issues deadline for publishers to order discs for new PlayStation games https://www.gamesindustry.biz/sony-issues-deadline-for-publishers-to-order-discs-for-new-playstation-games
 2026-12-10T11:03:10+00:00	Tencent invests additional €448m in Ubisoft, of which €350m is in subsidiary Vantage Studios https://www.gamesindustry.biz/tencent-invests-additional-448m-in-ubisoft-of-which-350m-is-in-subsidiary-vantage-studios
 2026-12-10T12:10:30+00:00	Report: Saudi Arabia's PIF nearing deal to merge EA and Savvy Games https://www.gamesindustry.biz/report-saudi-arabias-pif-nearing-deal-to-merge-electronic-arts-and-savvy-games-group
 2026-12-10T14:03:00+00:00	Ampere Analysis: Over 350,000 PS4 owners upgraded to PS5 in two weeks following GTA 6 launch https://www.gamesindustry.biz/ampere-analysis-over-350000-ps4-owners-upgraded-to-ps5-in-two-weeks-following-gta-6-launch
@@ -53,3 +49,7 @@
 2026-12-18T13:46:40+00:00	2026 drew the battle lines for the industry's next decade | Year in Review https://www.gamesindustry.biz/2026-drew-the-battle-lines-for-the-industrys-next-decade-year-in-review
 2026-12-18T15:12:30+00:00	GTA 6 helps boost UK retail sales index by 0.3% in November, ONS reports https://www.gamesindustry.biz/gta-6-helps-boost-uk-retail-sales-index-by-03-in-november-ons-reports
 2026-12-19T12:23:20+00:00	Xbox partners with Skydance for Halo movie and Warcraft TV series https://www.gamesindustry.biz/xbox-partners-with-skydance-for-halo-movie-and-warcraft-tv-series
+2026-12-21T10:10:40+00:00	Ready or Not dev Void Interactive is the latest indie to launch a publishing label, starting with spinoff Warrants: A Ready or Not Story https://www.gamesindustry.biz/ready-or-not-dev-void-interactive-is-the-latest-indie-to-launch-a-publishing-label-starting-with-spinoff-warrants-a-ready-or-not-story
+2026-12-21T11:19:20+00:00	"We're a small team with no server costs, we don't need to sell millions" – Splitgate dev 1047 Games abandons live-service titles to focus on budget-priced indies https://www.gamesindustry.biz/were-a-small-team-with-no-server-costs-we-dont-need-to-sell-millions-splitgate-dev-1047-games-abandons-live-service-titles-to-focus-on-budget-priced-indies
+2026-12-21T12:27:50+00:00	Games industry legal trends to watch in 2027: from unauthorised AI ports to pressure on virtual currencies | Year in Review https://www.gamesindustry.biz/games-industry-legal-trends-to-watch-in-2027-from-unauthorised-ai-ports-to-pressure-on-virtual-currencies-year-in-review
+2026-12-21T13:47:10+00:00	Gears of War creator Cliff Bleszinski says "vast majority" of devs are using AI, though "nobody's willing to admit they're doing it" https://www.gamesindustry.biz/gears-of-war-creator-cliff-bleszinski-says-vast-majority-of-devs-are-using-ai-though-nobodys-willing-to-admit-theyre-doing-it
