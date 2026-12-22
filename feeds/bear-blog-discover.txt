@@ -4,10 +4,8 @@
 # description = twtxt conversion of https://bearblog.dev/discover/feed/
 
 2026-12-18T18:41:00.375507+00:00	The wastefulness of tech https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/
-2026-12-19T01:59:23.440687+00:00	Digital Pen pals https://elliesunsettledmind.bearblog.dev/digital-pen-pals/
 2026-12-19T23:10:03.369627+00:00	this blog is mine and there are no rules. https://welchs-saves-the-day.bearblog.dev/this-blog-is-mine-and-there-are-no-rules/
 2026-12-19T23:39:00+00:00	I got my first... AI Agent Comment? https://elliesunsettledmind.bearblog.dev/i-got-my-first-ai-agent-comment/
-2026-12-20T01:37:00+00:00	A lot of people on here have what I'd call a "Great Replacement" view of "social media" https://usamin.bearblog.dev/thoughts-on-xkcd/
 2026-12-20T13:39:22.138031+00:00	from special it's not very far to Alone https://tiramisu.bearblog.dev/blind-date/
 2026-12-20T15:19:05.895808+00:00	the internet was somewhere you went https://jonathansimmons.ca/the-internet-was-somewhere-you-went/
 2026-12-20T15:24:00+00:00	TL;DR https://robertbirming.com/tldr/
@@ -20,6 +18,8 @@
 2026-12-21T15:25:00+00:00	Il cliente che non può morire https://calogerobonasia.it/il-cliente-che-non-puo-morire/
 2026-12-21T17:00:00+00:00	Scum, Zombies, Animals: What r/SeattleWA Says About People https://cultnorthwest.com/scum-zombies-animals/
 2026-12-21T17:03:00+00:00	Teddy Ruxpin: what the super-intelligent bear of the 1980s can teach us about AI today https://anani.io/teddy-ruxpin-ai/
-2026-12-21T17:21:22.429745+00:00	A Critical Mass of Fanatics https://borderbaronies.bearblog.dev/a-critical-mass-of-fanatics/
-2026-12-21T17:35:17.516458+00:00	how to smoke a cigarette https://pablos.live/how-to-smoke-a-cigarette/
-2026-12-21T17:48:00+00:00	christmas and a few things worth reading https://jonathansimmons.ca/christmas-and-a-few-things-worth-reading/
+2026-12-21T17:46:00+00:00	Is it even "social" media without the 'like' or 'upvote' counts? https://murugappan.com/social-in-social-media/
+2026-12-21T18:25:53.292227+00:00	re: am i selfish for wanting to share my art? https://hannahis.online/re-sharing-art/
+2026-12-21T20:49:00+00:00	Happy Solstice, Have some Cat Divination (2026 edition) https://blog.curiousquail.com/happy-solstice-have-some-cat-divination-2026-edition/
+2026-12-21T20:54:00+00:00	I Have a New Job, and I Think It’s Hilarious https://joshgriffiths.site/i-have-a-new-job-and-i-think-its-hilarious/
+2026-12-22T00:40:00+00:00	王菲：一场梦的十年 https://shreckoner.bearblog.dev/8956/
