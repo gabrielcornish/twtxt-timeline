@@ -3,8 +3,6 @@
 # source = https://www.gamesindustry.biz/feed
 # description = twtxt conversion of https://www.gamesindustry.biz/feed
 
-2026-12-10T11:03:10+00:00	Tencent invests additional €448m in Ubisoft, of which €350m is in subsidiary Vantage Studios https://www.gamesindustry.biz/tencent-invests-additional-448m-in-ubisoft-of-which-350m-is-in-subsidiary-vantage-studios
-2026-12-10T12:10:30+00:00	Report: Saudi Arabia's PIF nearing deal to merge EA and Savvy Games https://www.gamesindustry.biz/report-saudi-arabias-pif-nearing-deal-to-merge-electronic-arts-and-savvy-games-group
 2026-12-10T14:03:00+00:00	Ampere Analysis: Over 350,000 PS4 owners upgraded to PS5 in two weeks following GTA 6 launch https://www.gamesindustry.biz/ampere-analysis-over-350000-ps4-owners-upgraded-to-ps5-in-two-weeks-following-gta-6-launch
 2026-12-10T15:00:00+00:00	PlayStation using AI tools in development workflow to improve efficiency, "not as a tool to replace people" https://www.gamesindustry.biz/playstation-using-ai-tools-in-development-workflow-to-improve-efficiency-not-as-a-tool-to-replace-people
 2026-12-10T15:12:10+00:00	"We can't pretend that games are just toys any more" – War Fantasy explores the diminishing line between military shooters and real-life war https://www.gamesindustry.biz/we-cant-pretend-that-games-are-just-toys-any-more-war-fantasy-explores-the-diminishing-line-between-military-shooters-and-real-life-war
@@ -53,3 +51,5 @@
 2026-12-21T11:19:20+00:00	"We're a small team with no server costs, we don't need to sell millions" – Splitgate dev 1047 Games abandons live-service titles to focus on budget-priced indies https://www.gamesindustry.biz/were-a-small-team-with-no-server-costs-we-dont-need-to-sell-millions-splitgate-dev-1047-games-abandons-live-service-titles-to-focus-on-budget-priced-indies
 2026-12-21T12:27:50+00:00	Games industry legal trends to watch in 2027: from unauthorised AI ports to pressure on virtual currencies | Year in Review https://www.gamesindustry.biz/games-industry-legal-trends-to-watch-in-2027-from-unauthorised-ai-ports-to-pressure-on-virtual-currencies-year-in-review
 2026-12-21T13:47:10+00:00	Gears of War creator Cliff Bleszinski says "vast majority" of devs are using AI, though "nobody's willing to admit they're doing it" https://www.gamesindustry.biz/gears-of-war-creator-cliff-bleszinski-says-vast-majority-of-devs-are-using-ai-though-nobodys-willing-to-admit-theyre-doing-it
+2026-12-22T09:00:00+00:00	GamesIndustry.biz presents... the Year In Numbers 2026 | Year in Review https://www.gamesindustry.biz/gamesindustrybiz-presents-the-year-in-numbers-2026-year-in-review
+2026-12-22T09:00:00+00:00	New satirical comedy based on Bungie's development of Halo in the works https://www.gamesindustry.biz/new-satirical-comedy-based-on-bungies-development-of-halo-in-the-works

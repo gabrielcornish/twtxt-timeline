@@ -3,23 +3,23 @@
 # source = https://bearblog.dev/discover/feed/
 # description = twtxt conversion of https://bearblog.dev/discover/feed/
 
-2026-12-18T18:41:00.375507+00:00	The wastefulness of tech https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/
 2026-12-19T23:10:03.369627+00:00	this blog is mine and there are no rules. https://welchs-saves-the-day.bearblog.dev/this-blog-is-mine-and-there-are-no-rules/
-2026-12-19T23:39:00+00:00	I got my first... AI Agent Comment? https://elliesunsettledmind.bearblog.dev/i-got-my-first-ai-agent-comment/
-2026-12-20T13:39:22.138031+00:00	from special it's not very far to Alone https://tiramisu.bearblog.dev/blind-date/
 2026-12-20T15:19:05.895808+00:00	the internet was somewhere you went https://jonathansimmons.ca/the-internet-was-somewhere-you-went/
 2026-12-20T15:24:00+00:00	TL;DR https://robertbirming.com/tldr/
-2026-12-20T15:54:10.876089+00:00	The Elephant in My Room https://saigonsam.com/the-elephant-in-my-room/
 2026-12-20T16:37:00+00:00	...a San Francisco sunset swap. https://coreyblogs.com/a-san-francisco-sunset-swap/
 2026-12-20T18:09:00+00:00	an introduction of sorts https://hannahis.online/an-introduction-of-sorts/
 2026-12-21T02:50:00+00:00	When will we notice each other again! https://alieniloquy.bearblog.dev/when-will-we-notice-each-other-again/
 2026-12-21T08:58:01.488004+00:00	Story: The Inventory https://balancedbean.bearblog.dev/story-the-inventory/
 2026-12-21T14:38:00+00:00	On Maintaining Human Spaces https://atmosphericunderworld.com/on-maintaining-human-spaces/
-2026-12-21T15:25:00+00:00	Il cliente che non può morire https://calogerobonasia.it/il-cliente-che-non-puo-morire/
 2026-12-21T17:00:00+00:00	Scum, Zombies, Animals: What r/SeattleWA Says About People https://cultnorthwest.com/scum-zombies-animals/
 2026-12-21T17:03:00+00:00	Teddy Ruxpin: what the super-intelligent bear of the 1980s can teach us about AI today https://anani.io/teddy-ruxpin-ai/
-2026-12-21T17:46:00+00:00	Is it even "social" media without the 'like' or 'upvote' counts? https://murugappan.com/social-in-social-media/
 2026-12-21T18:25:53.292227+00:00	re: am i selfish for wanting to share my art? https://hannahis.online/re-sharing-art/
 2026-12-21T20:49:00+00:00	Happy Solstice, Have some Cat Divination (2026 edition) https://blog.curiousquail.com/happy-solstice-have-some-cat-divination-2026-edition/
 2026-12-21T20:54:00+00:00	I Have a New Job, and I Think It’s Hilarious https://joshgriffiths.site/i-have-a-new-job-and-i-think-its-hilarious/
+2026-12-21T21:51:00+00:00	On Normalcy Horror https://asmallelsewhere.com/on-normalcy-horror/
+2026-12-21T22:31:00+00:00	[poetry] my fridgle creations https://blog.avas.space/fridgle/
+2026-12-21T23:16:38.611399+00:00	re: when will we notice each other again? https://blog.avas.space/reply-notice-eachother/
 2026-12-22T00:40:00+00:00	王菲：一场梦的十年 https://shreckoner.bearblog.dev/8956/
+2026-12-22T02:49:00+00:00	Thoughts on Dirty Wrap https://nflatrea.bearblog.dev/thoughts-on-dirty-wrap/
+2026-12-22T04:02:00+00:00	Ursa Netbook - Update https://jetgirl.art/ursa-netbook-update/
+2026-12-22T04:04:00+00:00	Melbourne, One Tram Stop at a Time https://teddyaryono.dev/melbourne-one-tram-stop-at-a-time/
