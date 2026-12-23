@@ -3,12 +3,9 @@
 # source = https://bearblog.dev/discover/feed/
 # description = twtxt conversion of https://bearblog.dev/discover/feed/
 
-2026-12-20T15:24:00+00:00	TL;DR https://robertbirming.com/tldr/
 2026-12-21T02:50:00+00:00	When will we notice each other again! https://alieniloquy.bearblog.dev/when-will-we-notice-each-other-again/
 2026-12-21T18:25:53.292227+00:00	re: am i selfish for wanting to share my art? https://hannahis.online/re-sharing-art/
-2026-12-21T20:49:00+00:00	Happy Solstice, Have some Cat Divination (2026 edition) https://blog.curiousquail.com/happy-solstice-have-some-cat-divination-2026-edition/
 2026-12-21T20:54:00+00:00	I Have a New Job, and I Think It’s Hilarious https://joshgriffiths.site/i-have-a-new-job-and-i-think-its-hilarious/
-2026-12-21T21:51:00+00:00	On Normalcy Horror https://asmallelsewhere.com/on-normalcy-horror/
 2026-12-21T23:16:00+00:00	Mental frameworks I’ve given up https://mossnotes.bearblog.dev/mental-frameworks-ive-given-up/
 2026-12-21T23:16:38.611399+00:00	re: when will we notice each other again? https://blog.avas.space/reply-notice-eachother/
 2026-12-22T04:02:00+00:00	Ursa Netbook - Update https://jetgirl.art/ursa-netbook-update/
@@ -21,5 +18,8 @@
 2026-12-22T18:30:00+00:00	My favorite new software of 2026 https://blog.lauramichet.com/my-favorite-new-software-of-2026/
 2026-12-22T19:27:00+00:00	I do not consent to be governed by AI corporations https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/
 2026-12-22T21:28:00+00:00	In which I make gnocchi but end up with something far worse 😌 https://penelopetoast.bearblog.dev/cursed_gnocchi/
-2026-12-23T00:44:49.324535+00:00	Week 4: Going no contact with an Avoidant https://elliesunsettledmind.bearblog.dev/week-4-going-no-contact-with-an-avoidant/
+2026-12-22T22:30:00+00:00	Goodbye, Fediverse. It was an amazing ride! https://arnel.bearblog.dev/goodbye-fediverse/
 2026-12-23T06:06:36.938894+00:00	Letter to a hesitant blogger https://robertbirming.com/letter-hesitant-blogger/
+2026-12-23T09:35:00+00:00	the measuring on bearblog https://mychair.bearblog.dev/the-measuring-on-bearblog/
+2026-12-23T12:16:00+00:00	Have a Goodie: An Interview with Herman from Bear Blog https://theprivacydad.com/interview-with-herman-of-bear-blog/
+2026-12-23T15:28:57.725763+00:00	MCU Is Now Officially Doctor Doom https://yenthinks.bearblog.dev/mcu-is-now-officially-doctor-doom/

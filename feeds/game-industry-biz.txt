@@ -3,7 +3,6 @@
 # source = https://www.gamesindustry.biz/feed
 # description = twtxt conversion of https://www.gamesindustry.biz/feed
 
-2026-12-10T15:12:10+00:00	"We can't pretend that games are just toys any more" – War Fantasy explores the diminishing line between military shooters and real-life war https://www.gamesindustry.biz/we-cant-pretend-that-games-are-just-toys-any-more-war-fantasy-explores-the-diminishing-line-between-military-shooters-and-real-life-war
 2026-12-11T08:44:00+00:00	GTA 6 wins eight of nine nominations at The Game Awards 2026, including GOTY https://www.gamesindustry.biz/gta-6-wins-eight-of-nine-nominations-at-the-game-awards-2026-including-goty
 2026-12-11T10:42:10+00:00	ESA calls on US government to extend proposed tax incentive bill for film and TV production to games industry https://www.gamesindustry.biz/esa-calls-on-us-government-to-extend-proposed-tax-incentive-bill-for-film-and-tv-production-to-games-industry
 2026-12-11T13:08:00+00:00	Acorn Computers co-founder Chris Curry passes away at 80 https://www.gamesindustry.biz/acorn-computers-co-founder-chris-curry-passes-away-at-80
@@ -53,3 +52,4 @@
 2026-12-22T09:00:00+00:00	GamesIndustry.biz presents... the Year In Numbers 2026 | Year in Review https://www.gamesindustry.biz/gamesindustrybiz-presents-the-year-in-numbers-2026-year-in-review
 2026-12-22T11:00:00+00:00	NetEase live-service title Destiny: Rising to "cease operations" in February 2027 https://www.gamesindustry.biz/netease-live-service-title-destiny-rising-to-cease-operations-in-february-2027
 2026-12-23T09:00:00+00:00	Do game subscription platforms owe developers more? | Opinion https://www.gamesindustry.biz/do-game-subscription-platforms-owe-developers-more-opinion
+2026-12-23T13:06:30+00:00	Happy holidays from GamesIndustry.biz https://www.gamesindustry.biz/happy-holidays-from-gamesindustrybiz-1
