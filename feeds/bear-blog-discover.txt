@@ -11,7 +11,6 @@
 2026-12-22T11:38:55.863000+00:00	🌑  If something feels off, it probably is https://blog.dessy.me/if-something-feels-off/
 2026-12-22T12:57:49.447110+00:00	Dead man's e-mails https://itsme.bearblog.dev/dead-mans-e-mails/
 2026-12-22T18:30:00+00:00	My favorite new software of 2026 https://blog.lauramichet.com/my-favorite-new-software-of-2026/
-2026-12-22T19:27:00+00:00	I do not consent to be governed by AI corporations https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/
 2026-12-22T22:30:00+00:00	Goodbye, Fediverse. It was an amazing ride! https://arnel.bearblog.dev/goodbye-fediverse/
 2026-12-23T06:06:36.938894+00:00	Letter to a hesitant blogger https://robertbirming.com/letter-hesitant-blogger/
 2026-12-23T09:35:00+00:00	the measuring on bearblog https://mychair.bearblog.dev/the-measuring-on-bearblog/
@@ -19,6 +18,7 @@
 2026-12-23T13:27:00+00:00	I thought I saw my dead dad https://futureperfect.bearblog.dev/i-thought-i-saw-my-dead-dad/
 2026-12-23T15:07:45.165704+00:00	Storm Dreams https://saigonsam.com/storm-dreams/
 2026-12-23T15:28:57.725763+00:00	MCU Is Now Officially Doctor Doom https://yenthinks.bearblog.dev/mcu-is-now-officially-doctor-doom/
+2026-12-23T18:25:00+00:00	"show me the color of your heart" https://manateeswake.bearblog.dev/show-me-the-color-of-your-heart/
 2026-12-23T20:42:18.906415+00:00	PALADIN https://heatherundermoonlight.bearblog.dev/paladin/
 2026-12-23T21:27:23.447238+00:00	how to tell your relationship is over https://skuka.online/how-to-tell-your-relationship-is-over/
 2026-12-23T22:46:29.087918+00:00	RE: I do not consent to be governed by AI corporations https://yesbut.blog/re-i-do-not-consent-to-be-governed-by-ai-corporations/
