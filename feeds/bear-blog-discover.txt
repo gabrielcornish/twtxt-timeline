@@ -3,7 +3,6 @@
 # source = https://bearblog.dev/discover/feed/
 # description = twtxt conversion of https://bearblog.dev/discover/feed/
 
-2026-12-22T04:02:00+00:00	Ursa Netbook - Update https://jetgirl.art/ursa-netbook-update/
 2026-12-22T11:38:55.863000+00:00	🌑  If something feels off, it probably is https://blog.dessy.me/if-something-feels-off/
 2026-12-23T06:06:36.938894+00:00	Letter to a hesitant blogger https://robertbirming.com/letter-hesitant-blogger/
 2026-12-23T12:16:00+00:00	Have a Goodie: An Interview with Herman from Bear Blog https://theprivacydad.com/interview-with-herman-of-bear-blog/
@@ -13,13 +12,14 @@
 2026-12-24T04:11:26.259714+00:00	I found a job. https://piimyon.bearblog.dev/i-found-a-job/
 2026-12-24T13:28:34.124622+00:00	Why I never win arguments https://itsme.bearblog.dev/why-i-never-win-arguments/
 2026-12-24T14:41:00+00:00	Microsprite couldn't wait till Christmas morning https://mgx.bearblog.dev/microsprite-couldnt-wait-till-christmas-morning/
-2026-12-24T15:50:00+00:00	Stare Dark, Stare Deep Into the Fake Christmas Tree https://jpreu.com/stare-dark-stare-deep-into-the-fake-christmas-tree/
 2026-12-24T16:07:22.531289+00:00	It’s Christmas Eve and I Don’t Care https://saigonsam.com/its-christmas-eve-and-i-dont-care/
 2026-12-24T16:12:00+00:00	I'm not sure when or if i'll celebrate Christmas again https://forsomeone.bearblog.dev/im-not-sure-when-or-if-ill-celebrate-christmas-again/
-2026-12-24T16:28:00+00:00	RE: 50 things you should do on your website https://yesbut.blog/re-50-things-you-should-do-on-your-website/
 2026-12-24T16:58:27.305867+00:00	My Christmas Story https://neutrinobathing.com/my-christmas-story/
 2026-12-24T17:58:00+00:00	...the best thing about lunch at a tech giant. https://coreyblogs.com/the-best-thing-about-lunch-at-a-tech-giant/
 2026-12-25T04:45:00+00:00	Random Tab is Awesome https://mirroredworld.bearblog.dev/random-tab-is-awesome/
-2026-12-25T07:40:00+00:00	The Twelve-Meter Ceiling https://calogerobonasia.it/the-twelve-meter-ceiling/
 2026-12-25T12:14:00+00:00	real big sky https://life.drsh.io/real-big-sky/
 2026-12-25T13:16:42.046908+00:00	Remember when the AI got married https://noise2signal.bearblog.dev/remember-when-the-ai-got-married/
+2026-12-25T16:09:07.371539+00:00	A Lifetime in the Margin of Error https://peterlovisek.com/a-lifetime-in-the-margin-of-error/
+2026-12-25T17:54:00+00:00	tolkien and beer https://jonathansimmons.ca/tolkien-and-beer/
+2026-12-25T18:04:25.365109+00:00	I'm Glad It's Over https://saigonsam.com/im-glad-its-over/
+2026-12-25T18:59:00+00:00	The Saddest Version of Myself https://notes.jeddacp.com/the-saddest-version-of-myself/
