@@ -3,7 +3,6 @@
 # source = https://www.gamesindustry.biz/feed
 # description = twtxt conversion of https://www.gamesindustry.biz/feed
 
-2026-12-11T10:42:10+00:00	ESA calls on US government to extend proposed tax incentive bill for film and TV production to games industry https://www.gamesindustry.biz/esa-calls-on-us-government-to-extend-proposed-tax-incentive-bill-for-film-and-tv-production-to-games-industry
 2026-12-11T13:08:00+00:00	Acorn Computers co-founder Chris Curry passes away at 80 https://www.gamesindustry.biz/acorn-computers-co-founder-chris-curry-passes-away-at-80
 2026-12-11T13:51:40+00:00	Hitman World of Assassination reaches 88m players and surpasses 28m lifetime units sold https://www.gamesindustry.biz/hitman-world-of-assassination-reaches-88m-players-and-surpasses-28m-lifetime-units-sold
 2026-12-11T14:14:00+00:00	PCGamesN and Pocket Tactics publisher Network N laying off majority of editorial staff https://www.gamesindustry.biz/pcgamesn-and-pocket-tactics-publisher-network-n-laying-off-majority-of-editorial-staff
@@ -47,9 +46,10 @@
 2026-12-21T11:19:20+00:00	"We're a small team with no server costs, we don't need to sell millions" – Splitgate dev 1047 Games abandons live-service titles to focus on budget-priced indies https://www.gamesindustry.biz/were-a-small-team-with-no-server-costs-we-dont-need-to-sell-millions-splitgate-dev-1047-games-abandons-live-service-titles-to-focus-on-budget-priced-indies
 2026-12-21T12:27:50+00:00	Games industry legal trends to watch in 2027: from unauthorised AI ports to pressure on virtual currencies | Year in Review https://www.gamesindustry.biz/games-industry-legal-trends-to-watch-in-2027-from-unauthorised-ai-ports-to-pressure-on-virtual-currencies-year-in-review
 2026-12-21T13:47:10+00:00	Gears of War creator Cliff Bleszinski says "vast majority" of devs are using AI, though "nobody's willing to admit they're doing it" https://www.gamesindustry.biz/gears-of-war-creator-cliff-bleszinski-says-vast-majority-of-devs-are-using-ai-though-nobodys-willing-to-admit-theyre-doing-it
-2026-12-22T09:00:00+00:00	New satirical comedy based on Bungie's development of Halo in the works https://www.gamesindustry.biz/new-satirical-comedy-based-on-bungies-development-of-halo-in-the-works
 2026-12-22T09:00:00+00:00	GamesIndustry.biz presents... the Year In Numbers 2026 | Year in Review https://www.gamesindustry.biz/gamesindustrybiz-presents-the-year-in-numbers-2026-year-in-review
+2026-12-22T09:00:00+00:00	New satirical comedy based on Bungie's development of Halo in the works https://www.gamesindustry.biz/new-satirical-comedy-based-on-bungies-development-of-halo-in-the-works
 2026-12-22T11:00:00+00:00	NetEase live-service title Destiny: Rising to "cease operations" in February 2027 https://www.gamesindustry.biz/netease-live-service-title-destiny-rising-to-cease-operations-in-february-2027
 2026-12-23T09:00:00+00:00	Do game subscription platforms owe developers more? | Opinion https://www.gamesindustry.biz/do-game-subscription-platforms-owe-developers-more-opinion
 2026-12-23T13:06:30+00:00	Happy holidays from GamesIndustry.biz https://www.gamesindustry.biz/happy-holidays-from-gamesindustrybiz-1
 2026-12-24T13:17:00+00:00	John and Brenda Romero on the games industry crisis | Best of 2026 https://www.gamesindustry.biz/john-and-brenda-romero-on-the-games-industry-crisis-best-of-2026
+2026-12-26T11:55:00+00:00	Joe Brammer, CEO of Wardogs studio Bulkhead, on going independent from Tencent | Best of 2026 https://www.gamesindustry.biz/joe-brammer-ceo-of-wardogs-studio-bulkhead-on-going-independent-from-tencent-best-of-2026
