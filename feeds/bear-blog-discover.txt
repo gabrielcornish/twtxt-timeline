@@ -5,9 +5,7 @@
 
 2026-12-23T06:06:36.938894+00:00	Letter to a hesitant blogger https://robertbirming.com/letter-hesitant-blogger/
 2026-12-23T12:16:00+00:00	Have a Goodie: An Interview with Herman from Bear Blog https://theprivacydad.com/interview-with-herman-of-bear-blog/
-2026-12-23T13:27:00+00:00	I thought I saw my dead dad https://futureperfect.bearblog.dev/i-thought-i-saw-my-dead-dad/
 2026-12-23T21:27:23.447238+00:00	how to tell your relationship is over https://skuka.online/how-to-tell-your-relationship-is-over/
-2026-12-24T04:11:26.259714+00:00	I found a job. https://piimyon.bearblog.dev/i-found-a-job/
 2026-12-24T13:28:34.124622+00:00	Why I never win arguments https://itsme.bearblog.dev/why-i-never-win-arguments/
 2026-12-24T14:41:00+00:00	Microsprite couldn't wait till Christmas morning https://mgx.bearblog.dev/microsprite-couldnt-wait-till-christmas-morning/
 2026-12-24T16:07:22.531289+00:00	It’s Christmas Eve and I Don’t Care https://saigonsam.com/its-christmas-eve-and-i-dont-care/
@@ -15,11 +13,13 @@
 2026-12-24T16:58:27.305867+00:00	My Christmas Story https://neutrinobathing.com/my-christmas-story/
 2026-12-24T17:58:00+00:00	...the best thing about lunch at a tech giant. https://coreyblogs.com/the-best-thing-about-lunch-at-a-tech-giant/
 2026-12-25T04:45:00+00:00	Random Tab is Awesome https://mirroredworld.bearblog.dev/random-tab-is-awesome/
-2026-12-25T11:00:00+00:00	my wish for Christmas: a cosy reading corner https://pinewind.bearblog.dev/my-wish-for-christmas-a-cosy-reading-corner/
 2026-12-25T12:14:00+00:00	real big sky https://life.drsh.io/real-big-sky/
-2026-12-25T13:16:42.046908+00:00	Remember when the AI got married https://noise2signal.bearblog.dev/remember-when-the-ai-got-married/
+2026-12-25T16:48:00+00:00	I went to the midnight mass this year but the midnight mass didn't come to me... https://kaos.bearblog.dev/i-went-to-the-midnight-mass-this-year-but-the-midnight-mass-didnt-come-to-me/
 2026-12-25T17:54:00+00:00	tolkien and beer https://jonathansimmons.ca/tolkien-and-beer/
 2026-12-25T18:04:25.365109+00:00	I'm Glad It's Over https://saigonsam.com/im-glad-its-over/
 2026-12-25T18:59:00+00:00	The Saddest Version of Myself https://notes.jeddacp.com/the-saddest-version-of-myself/
-2026-12-25T20:38:00+00:00	The Weight of Words https://niaocollective.bearblog.dev/the-weight-of-words/
 2026-12-25T22:13:00+00:00	#038: THE ROMULAN WAY https://deepspacespines.bearblog.dev/038-romulan-way/
+2026-12-25T23:16:00+00:00	...the weekly Ellie! https://coreyblogs.com/the-weekly-ellie-8/
+2026-12-26T00:45:00+00:00	This Christmas Looks Different https://elliesunsettledmind.bearblog.dev/this-christmas-looks-different/
+2026-12-26T03:18:52.414597+00:00	floating as a child in a god-sized stomach https://unicornsarereal.lol/floating-as-a-child-in-a-god-sized-stomach/
+2026-12-26T05:00:00+00:00	The bewitching Baroness von Schraeder https://crystaljjlee.com/bewitching-baroness-von-schraeder/
