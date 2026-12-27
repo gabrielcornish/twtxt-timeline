@@ -3,9 +3,6 @@
 # source = https://bearblog.dev/discover/feed/
 # description = twtxt conversion of https://bearblog.dev/discover/feed/
 
-2026-12-23T21:27:23.447238+00:00	how to tell your relationship is over https://skuka.online/how-to-tell-your-relationship-is-over/
-2026-12-24T14:41:00+00:00	Microsprite couldn't wait till Christmas morning https://mgx.bearblog.dev/microsprite-couldnt-wait-till-christmas-morning/
-2026-12-24T17:58:00+00:00	...the best thing about lunch at a tech giant. https://coreyblogs.com/the-best-thing-about-lunch-at-a-tech-giant/
 2026-12-25T04:45:00+00:00	Random Tab is Awesome https://mirroredworld.bearblog.dev/random-tab-is-awesome/
 2026-12-25T12:14:00+00:00	real big sky https://life.drsh.io/real-big-sky/
 2026-12-25T18:04:25.365109+00:00	I'm Glad It's Over https://saigonsam.com/im-glad-its-over/
@@ -19,7 +16,10 @@
 2026-12-26T11:54:00+00:00	A RUNNING COMMENTARY ON “PARADISE LOST”: BOOKS FIVE, SIX, AND SEVEN https://www.toadwanderings.com/a-running-commentary-on-paradise-lost-books-five-six-and-seven/
 2026-12-26T12:17:00+00:00	Best of 2026: The Lone Bard's Solo RPG Favorites https://thelonebard.com/best-of-2026/
 2026-12-26T13:06:00+00:00	AI coffee filter? https://robertbirming.com/ai-coffee-filter/
+2026-12-26T14:02:26.216989+00:00	Here's where I'm movie logging now https://blog.lauramichet.com/heres-where-im-movie-logging-now/
 2026-12-26T16:08:00+00:00	Drunk Monkey with a Crayon https://saigonsam.com/drunk-monkey-with-a-crayon/
 2026-12-26T17:00:00+00:00	How Seattle Invented Teriyaki (and Why It Tastes Korean) https://cultnorthwest.com/seattle-teriyaki/
 2026-12-26T17:32:13.653059+00:00	When it Rains https://notes.jeddacp.com/when-it-rains/
-2026-12-26T17:40:00+00:00	Xenoblade Chronicles 3, Utena, and Breaking the Cycle https://crescendo.bearblog.dev/xenoblade-chronicles-3-utena-and-breaking-the-cycle/
+2026-12-26T20:43:06.276984+00:00	The Conversation https://jellyfishlines.bearblog.dev/the-conversation/
+2026-12-26T21:34:28.086646+00:00	OVER/UNDER: after the after-action https://earthclank.games/blog/over-under-through/
+2026-12-27T00:48:00+00:00	The Courage to Be Unhelpful: Why Polite Machines Fold When You Push Back https://jacktan.bearblog.dev/the-courage-to-be-unhelpful-polite-machines-fold/
