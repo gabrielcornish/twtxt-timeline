@@ -3,7 +3,6 @@
 # source = https://www.gamesindustry.biz/feed
 # description = twtxt conversion of https://www.gamesindustry.biz/feed
 
-2026-12-11T13:08:00+00:00	Acorn Computers co-founder Chris Curry passes away at 80 https://www.gamesindustry.biz/acorn-computers-co-founder-chris-curry-passes-away-at-80
 2026-12-11T13:51:40+00:00	Hitman World of Assassination reaches 88m players and surpasses 28m lifetime units sold https://www.gamesindustry.biz/hitman-world-of-assassination-reaches-88m-players-and-surpasses-28m-lifetime-units-sold
 2026-12-11T14:14:00+00:00	PCGamesN and Pocket Tactics publisher Network N laying off majority of editorial staff https://www.gamesindustry.biz/pcgamesn-and-pocket-tactics-publisher-network-n-laying-off-majority-of-editorial-staff
 2026-12-11T14:44:20+00:00	The Game Awards showcased an industry taking no risks | Opinion https://www.gamesindustry.biz/the-game-awards-showcased-an-industry-taking-no-risks-opinion
@@ -53,3 +52,4 @@
 2026-12-23T13:06:30+00:00	Happy holidays from GamesIndustry.biz https://www.gamesindustry.biz/happy-holidays-from-gamesindustrybiz-1
 2026-12-24T13:17:00+00:00	John and Brenda Romero on the games industry crisis | Best of 2026 https://www.gamesindustry.biz/john-and-brenda-romero-on-the-games-industry-crisis-best-of-2026
 2026-12-26T11:55:00+00:00	Joe Brammer, CEO of Wardogs studio Bulkhead, on going independent from Tencent | Best of 2026 https://www.gamesindustry.biz/joe-brammer-ceo-of-wardogs-studio-bulkhead-on-going-independent-from-tencent-best-of-2026
+2026-12-27T16:12:00+00:00	The rise of the grey gamers | Best of 2026 https://www.gamesindustry.biz/the-rise-of-the-grey-gamers-best-of-2026
