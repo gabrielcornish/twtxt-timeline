@@ -3,23 +3,23 @@
 # source = https://bearblog.dev/discover/feed/
 # description = twtxt conversion of https://bearblog.dev/discover/feed/
 
-2026-12-25T18:04:25.365109+00:00	I'm Glad It's Over https://saigonsam.com/im-glad-its-over/
-2026-12-27T00:55:00+00:00	Chain reactions: a Manifesto Jam 2026 retrospective https://haraiva.bearblog.dev/chain-reactions-a-manifesto-jam-2026-retrospective/
 2026-12-27T03:44:00+00:00	I Got Fired From My Job and Couldn't Be Happier https://blog.absurdpirate.com/i-got-fired-from-my-job-and-couldnt-be-happier/
 2026-12-27T15:24:21.775253+00:00	I humbly offer you some animal photos https://annoflo.net/humble-animal-photos/
 2026-12-27T16:08:51.697320+00:00	So it's come to this. https://itsme.bearblog.dev/so-its-come-to-this/
-2026-12-27T19:43:45.307129+00:00	My Odd Avatar https://neutrinobathing.com/my-odd-avatar/
-2026-12-27T23:18:15.025664+00:00	Apparently I'm Not a Girl's Girl https://elliesunsettledmind.bearblog.dev/apparently-im-not-a-girls-girl/
 2026-12-28T04:53:00+00:00	Re: how to tell your relationship is over https://toska.bearblog.dev/re-how-to-tell-your-relationship-is-over/
 2026-12-28T09:06:31.706487+00:00	Websites Are Dead. Long Live the Domain Name. https://money.bearblog.dev/websites-are-dead-long-live-the-domain-name/
 2026-12-28T12:35:22.403995+00:00	Things I’d otherwise forget https://barelydiscernible.bearblog.dev/things-id-otherwise-forget/
 2026-12-28T12:51:40.345684+00:00	Woke up to a bunch of evil fucking news https://blog.lauramichet.com/woke-up-to-a-bunch-of-evil-fucking-news/
 2026-12-28T15:14:00+00:00	The Unfortunate Persistence of Me https://saigonsam.com/the-unfortunate-persistence-of-me/
-2026-12-28T15:50:51.132915+00:00	The 6 best games I played in 2026 https://ramblingfox.bearblog.dev/the-6-best-games-i-played-in-2026/
 2026-12-28T16:20:00+00:00	...a little game: try not to yawn. https://coreyblogs.com/a-little-game-try-not-to-yawn/
 2026-12-28T16:40:00+00:00	Sobre um trem bão https://spirit.bearblog.dev/sobre-um-trem-bao/
 2026-12-28T18:46:00+00:00	Disagreeing without unkindness https://robertbirming.com/disagreeing-without-unkindness/
 2026-12-28T19:56:00+00:00	Bouchra is my favorite movie of 2026 https://goyavoyage.bearblog.dev/bouchra-is-my-favorite-movie-of-2026/
 2026-12-28T20:33:00+00:00	🇨🇺 We Starved Them, Now We're Bombing Them https://blog.dessy.me/we-starved-them-now-were-bombing-them/
-2026-12-29T00:48:00+00:00	52 Ancestors: Week 52, Benajiah and Eunice B. (Campbell) Campbell https://neobliviscaris.bearblog.dev/52-ancestors-week-52/
+2026-12-28T21:35:15.116158+00:00	Christmas break https://nextchapter.bearblog.dev/christmas-break/
+2026-12-29T01:22:47.684588+00:00	weeknotes 122826 https://mariah.bearblog.dev/weeknotes-122826/
+2026-12-29T01:42:42.139394+00:00	a newbie works on some watches https://notes.partlark.com/a-newbie-works-on-some-watches/
 2026-12-29T02:28:00+00:00	Romanticizing the Past https://elliesunsettledmind.bearblog.dev/romanticizing-the-past/
+2026-12-29T03:00:00+00:00	别信什么「睡大觉理论」 https://blog.solazy.me/20261229/
+2026-12-29T07:46:00+00:00	Wrapped up https://markwoodhall.com/wrapped-up/
+2026-12-29T10:01:00+00:00	Il cavallo di fuoco https://calogerobonasia.it/il-cavallo-di-fuoco/
