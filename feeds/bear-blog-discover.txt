@@ -4,15 +4,12 @@
 # description = twtxt conversion of https://bearblog.dev/discover/feed/
 
 2026-12-28T18:46:00+00:00	Disagreeing without unkindness https://robertbirming.com/disagreeing-without-unkindness/
-2026-12-29T08:16:00+00:00	If I Can Beat Cancer, I Will Do So While Dancing Up a Rock Face https://thehourisblue.com/if-i-can-beat-cancer-i-will-do-so-while-dancing-up-a-rock-face/
 2026-12-29T17:25:00+00:00	...seven favorite unfancy things from 2026! https://coreyblogs.com/seven-favorite-unfancy-things-from-2026/
 2026-12-29T18:25:19.611574+00:00	personal websites really haven't changed much! https://blog.avas.space/personal-web-simpsons/
-2026-12-29T19:44:49.189859+00:00	Thanks for the email https://radiolefty.bearblog.dev/thanks-for-the-email/
 2026-12-29T20:33:00+00:00	let marvel die https://rnotte.art/let-marvel-die/
 2026-12-29T21:46:00+00:00	Maybe Marco Rubio Should Talk to Someone about his Communism Trauma https://nostalgia.bearblog.dev/communism-trauma/
 2026-12-29T22:59:00+00:00	Something I Love About the Discover Page https://deerbones.bearblog.dev/something-i-love-about-bear/
 2026-12-29T23:59:43.356527+00:00	I Can't Afford to Quit Facebook https://nickafter60.bearblog.dev/i-cant-afford-to-quit-facebook/
-2026-12-30T02:55:00+00:00	Controversialist (OD&D Class) https://idraluna-archives.bearblog.dev/controversialist-odd-class/
 2026-12-30T12:13:24.695297+00:00	What are we holding on to? https://conscientiousnihilism.bearblog.dev/what-are-we-holding-on-to/
 2026-12-30T15:01:06.022602+00:00	Software Isn't Having a Comeback. Cybersecurity Is. https://money.bearblog.dev/software-isnt-having-a-comeback-cybersecurity-is/
 2026-12-30T15:29:00+00:00	for sale: words, lightly used https://tiramisu.bearblog.dev/for-sale-words/
@@ -22,4 +19,7 @@
 2026-12-30T22:52:31.413320+00:00	Here's to the humans https://anani.io/heres-to-the-humans/
 2026-12-31T01:00:00+00:00	Letting go of my teaching position https://bw.bearblog.dev/bye-ceu/
 2026-12-31T01:49:00+00:00	A Hobby That Should Take Itself More Seriously https://afraidofencounters.bearblog.dev/a-hobby-that-should-take-itself-more-seriously/
-2026-12-31T11:18:00+00:00	Making more stuff and faster never solved society's issues https://whateverthewindbrings.com/making-more-stuff-and-faster-never-solved-societys-issues/
+2026-12-31T11:18:00+00:00	Making more stuff and faster has never solved society's issues https://whateverthewindbrings.com/making-more-stuff-and-faster-has-never-solved-societys-issues/
+2026-12-31T14:50:00+00:00	Combat as Preparation https://brackish-draught.bearblog.dev/combat-as-preparation/
+2026-12-31T17:45:00+00:00	Nouns I Verbed 2026 https://jannouna.dev/nouns-i-verbed-2026/
+2026-12-31T19:59:41.805608+00:00	All I Want for Christmas... is Human Rights, Universal Suffrage and a Complete Dismantling of a Repressive Regime (Does that Fit on a Card?) https://niaocollective.bearblog.dev/all-i-want-for-christmas/
