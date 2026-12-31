@@ -3,9 +3,7 @@
 # source = https://bearblog.dev/discover/feed/
 # description = twtxt conversion of https://bearblog.dev/discover/feed/
 
-2026-12-28T09:06:31.706487+00:00	Websites Are Dead. Long Live the Domain Name. https://money.bearblog.dev/websites-are-dead-long-live-the-domain-name/
 2026-12-28T18:46:00+00:00	Disagreeing without unkindness https://robertbirming.com/disagreeing-without-unkindness/
-2026-12-28T20:33:00+00:00	🇨🇺 We Starved Them, Now We're Bombing Them https://blog.dessy.me/we-starved-them-now-were-bombing-them/
 2026-12-29T08:16:00+00:00	If I Can Beat Cancer, I Will Do So While Dancing Up a Rock Face https://thehourisblue.com/if-i-can-beat-cancer-i-will-do-so-while-dancing-up-a-rock-face/
 2026-12-29T17:00:18.440133+00:00	Because You're a Man https://widdershins.verja.net/because-youre-a-man/
 2026-12-29T17:25:00+00:00	...seven favorite unfancy things from 2026! https://coreyblogs.com/seven-favorite-unfancy-things-from-2026/
@@ -16,10 +14,12 @@
 2026-12-29T22:59:00+00:00	Something I Love About the Discover Page https://deerbones.bearblog.dev/something-i-love-about-bear/
 2026-12-29T23:59:43.356527+00:00	I Can't Afford to Quit Facebook https://nickafter60.bearblog.dev/i-cant-afford-to-quit-facebook/
 2026-12-30T02:55:00+00:00	Controversialist (OD&D Class) https://idraluna-archives.bearblog.dev/controversialist-odd-class/
-2026-12-30T04:14:00+00:00	Free Speech, Dead Dogma https://www.jenn.site/free-speech-dead-dogma/
 2026-12-30T12:13:24.695297+00:00	What are we holding on to? https://conscientiousnihilism.bearblog.dev/what-are-we-holding-on-to/
 2026-12-30T15:01:06.022602+00:00	Software Isn't Having a Comeback. Cybersecurity Is. https://money.bearblog.dev/software-isnt-having-a-comeback-cybersecurity-is/
 2026-12-30T15:07:24.588680+00:00	My Stars Shine Darkly Over Me https://saigonsam.com/my-stars-shine-darkly-over-me/
-2026-12-30T15:29:49.459469+00:00	for sale: words, lightly used https://tiramisu.bearblog.dev/for-sale-words/
+2026-12-30T15:29:00+00:00	for sale: words, lightly used https://tiramisu.bearblog.dev/for-sale-words/
 2026-12-30T16:48:00+00:00	...how to honor your late grandmother who sincerely believed in the health benefits of beer. https://coreyblogs.com/how-to-honor-your-beer-drinking-grandmother/
+2026-12-30T19:23:21.210541+00:00	27 hopes for 2027 https://olu.online/27-hopes-for-2027/
 2026-12-30T19:35:44.228482+00:00	Two Years, and Nobody Brought Cake https://abloggymess.com/two-years-and-nobody-brought-cake/
+2026-12-30T22:52:31.413320+00:00	Here's to the humans https://anani.io/heres-to-the-humans/
+2026-12-31T01:49:00+00:00	A Hobby That Should Take Itself More Seriously https://afraidofencounters.bearblog.dev/a-hobby-that-should-take-itself-more-seriously/
