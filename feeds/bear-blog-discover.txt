@@ -3,23 +3,23 @@
 # source = https://bearblog.dev/discover/feed/
 # description = twtxt conversion of https://bearblog.dev/discover/feed/
 
-2026-12-29T18:25:19.611574+00:00	personal websites really haven't changed much! https://blog.avas.space/personal-web-simpsons/
-2026-12-29T20:33:00+00:00	let marvel die https://rnotte.art/let-marvel-die/
-2026-12-29T22:59:00+00:00	Something I Love About the Discover Page https://deerbones.bearblog.dev/something-i-love-about-bear/
-2026-12-29T23:59:43.356527+00:00	I Can't Afford to Quit Facebook https://nickafter60.bearblog.dev/i-cant-afford-to-quit-facebook/
 2026-12-30T12:13:24.695297+00:00	What are we holding on to? https://conscientiousnihilism.bearblog.dev/what-are-we-holding-on-to/
 2026-12-30T15:29:00+00:00	for sale: words, lightly used https://tiramisu.bearblog.dev/for-sale-words/
 2026-12-30T16:48:00+00:00	...how to honor your late grandmother who sincerely believed in the health benefits of beer. https://coreyblogs.com/how-to-honor-your-beer-drinking-grandmother/
 2026-12-30T22:52:31.413320+00:00	Here's to the humans https://anani.io/heres-to-the-humans/
 2026-12-31T01:49:00+00:00	A Hobby That Should Take Itself More Seriously https://afraidofencounters.bearblog.dev/a-hobby-that-should-take-itself-more-seriously/
-2026-12-31T15:27:00+00:00	Cue the Flood of Retrospectives and Resolutions https://saigonsam.com/cue-the-flood/
-2026-12-31T16:28:00+00:00	My first zine ("Seashell") vs. my latest zines ("Mirror Cellini", "Language Limit at Green Whirlpool") https://maxbanshees.bearblog.dev/my-first-zine-vs-my-latest-zines/
+2026-12-31T17:45:00+00:00	Nouns I Verbed 2026 https://jannouna.dev/nouns-i-verbed-2026/
+2026-12-31T17:47:19.353420+00:00	non-news that is news: the Internet Archive has unionized! https://what.bearblog.dev/non-news-that-is-news-the-internet-archive-has-unionized/
 2026-12-31T18:08:00+00:00	hello, 2027 https://valentine.bearblog.dev/hello-2027/
-2026-12-31T18:47:27.805776+00:00	2026 in review https://jannouna.dev/2026-in-review/
 2026-12-31T19:57:58.688493+00:00	...2026, in links. https://coreyblogs.com/2026-in-links/
 2026-12-31T19:59:41.805608+00:00	All I Want for Christmas... is Human Rights, Universal Suffrage and a Complete Dismantling of a Repressive Regime (Does that Fit on a Card?) https://niaocollective.bearblog.dev/all-i-want-for-christmas/
 2026-12-31T21:17:00+00:00	The Answering Machine https://mrmarket.lol/the-answering-machine/
+2026-12-31T21:39:28.636189+00:00	Whatever you do don't get the flu. https://jetgirl.art/whatever-you-do-dont-get-the-flu/
 2026-12-31T23:24:54.348914+00:00	A Tin Full of Buttons https://rlraymond.com/a-tin-full-of-buttons/
 2027-01-01T00:49:36.008922+00:00	My Favorite Photos of 2026 https://autumn-wright.com/my-favorite-photos-of-2026/
 2027-01-01T01:58:00+00:00	BLOGGIES '27 https://elmc.at/bloggies27/
 2027-01-01T02:16:19.419887+00:00	Happy New Year and Goodbye https://rickw.bearblog.dev/happy-new-year-and-goodbye/
+2027-01-01T08:47:08.735302+00:00	IT'S GONNA BE ALRIGHT 2027 https://coconanananatsu.moe/its-going-to-be-alright-2027/
+2027-01-01T10:17:00+00:00	Metamorphosis https://ya.bearblog.dev/metamorphosis/
+2027-01-01T11:48:00+00:00	intentions 2027 https://joeb.bearblog.dev/intentions-2027/
+2027-01-01T14:03:00+00:00	A Rough End to the Year 2026 https://elliesunsettledmind.bearblog.dev/a-rough-end-to-the-year-2026/
