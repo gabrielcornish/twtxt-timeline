@@ -3,23 +3,23 @@
 # source = https://bearblog.dev/discover/feed/
 # description = twtxt conversion of https://bearblog.dev/discover/feed/
 
-2026-12-30T12:13:24.695297+00:00	What are we holding on to? https://conscientiousnihilism.bearblog.dev/what-are-we-holding-on-to/
-2026-12-30T15:29:00+00:00	for sale: words, lightly used https://tiramisu.bearblog.dev/for-sale-words/
 2026-12-30T16:48:00+00:00	...how to honor your late grandmother who sincerely believed in the health benefits of beer. https://coreyblogs.com/how-to-honor-your-beer-drinking-grandmother/
 2026-12-30T22:52:31.413320+00:00	Here's to the humans https://anani.io/heres-to-the-humans/
 2026-12-31T01:49:00+00:00	A Hobby That Should Take Itself More Seriously https://afraidofencounters.bearblog.dev/a-hobby-that-should-take-itself-more-seriously/
-2026-12-31T17:45:00+00:00	Nouns I Verbed 2026 https://jannouna.dev/nouns-i-verbed-2026/
 2026-12-31T17:47:19.353420+00:00	non-news that is news: the Internet Archive has unionized! https://what.bearblog.dev/non-news-that-is-news-the-internet-archive-has-unionized/
-2026-12-31T18:08:00+00:00	hello, 2027 https://valentine.bearblog.dev/hello-2027/
-2026-12-31T19:57:58.688493+00:00	...2026, in links. https://coreyblogs.com/2026-in-links/
-2026-12-31T19:59:41.805608+00:00	All I Want for Christmas... is Human Rights, Universal Suffrage and a Complete Dismantling of a Repressive Regime (Does that Fit on a Card?) https://niaocollective.bearblog.dev/all-i-want-for-christmas/
 2026-12-31T21:17:00+00:00	The Answering Machine https://mrmarket.lol/the-answering-machine/
 2026-12-31T21:39:28.636189+00:00	Whatever you do don't get the flu. https://jetgirl.art/whatever-you-do-dont-get-the-flu/
 2026-12-31T23:24:54.348914+00:00	A Tin Full of Buttons https://rlraymond.com/a-tin-full-of-buttons/
-2027-01-01T00:49:36.008922+00:00	My Favorite Photos of 2026 https://autumn-wright.com/my-favorite-photos-of-2026/
+2027-01-01T00:55:59.736821+00:00	To Everyone Who Just Kept Going This Year https://blogbysophiamarie.bearblog.dev/just-kept-going/
 2027-01-01T01:58:00+00:00	BLOGGIES '27 https://elmc.at/bloggies27/
 2027-01-01T02:16:19.419887+00:00	Happy New Year and Goodbye https://rickw.bearblog.dev/happy-new-year-and-goodbye/
-2027-01-01T08:47:08.735302+00:00	IT'S GONNA BE ALRIGHT 2027 https://coconanananatsu.moe/its-going-to-be-alright-2027/
-2027-01-01T10:17:00+00:00	Metamorphosis https://ya.bearblog.dev/metamorphosis/
+2027-01-01T03:10:05.182135+00:00	What I accomplished this year https://blog.lauramichet.com/what-i-accomplished-this-year/
+2027-01-01T09:28:00+00:00	please don't comment on how I speak https://hlomen.bearblog.dev/please-dont-comment-on-how-i-speak/
 2027-01-01T11:48:00+00:00	intentions 2027 https://joeb.bearblog.dev/intentions-2027/
+2027-01-01T13:12:00+00:00	The Secret Nut https://sem.bearblog.dev/secret-nut/
 2027-01-01T14:03:00+00:00	A Rough End to the Year 2026 https://elliesunsettledmind.bearblog.dev/a-rough-end-to-the-year-2026/
+2027-01-01T17:24:00+00:00	online forums are not suitable for discussion https://mychair.bearblog.dev/online-forums-are-not-suitable-for-discussion/
+2027-01-01T18:39:00+00:00	congratulations, traveler 🎣 https://savetooru.bearblog.dev/congratulations-traveler/
+2027-01-01T18:52:15.528380+00:00	2027 Resolutions - Write the Book, Improve the Blog, Plan for the Future https://joshgriffiths.site/2027-resolutions-write-the-book-improve-the-blog-plan-for-the-future/
+2027-01-01T18:59:25.706944+00:00	No License? No Problem! https://rickwiedeman.com/no-license-no-problem/
+2027-01-01T20:42:00+00:00	...the weekly Ellie! https://coreyblogs.com/the-weekly-ellie-9/
